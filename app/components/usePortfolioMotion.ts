@@ -13,13 +13,15 @@ export function usePortfolioMotion(rootRef: RefObject<HTMLDivElement | null>, pa
       gsap.registerPlugin(ScrollTrigger);
       const root = rootRef.current;
       const mm = gsap.matchMedia();
+      dispose = () => mm.revert();
       mm.add({ reduced: "(prefers-reduced-motion: reduce)", desktop: "(min-width: 901px)", fine: "(hover: hover) and (pointer: fine)" }, (context) => {
         const { reduced, desktop, fine } = context.conditions!;
         if (reduced) return;
         const select = gsap.utils.selector(root);
         const cleanups: (() => void)[] = [];
         // Keep the LCP heading and essential text visible from the first paint.
-        gsap.from(select(".hero-interface, .category-hero-image"), { y: desktop ? 26 : 12, duration: 1.1, ease: "power3.out", clearProps: "transform" });
+        const heroMedia = select(".hero-interface, .category-hero-image");
+        if (heroMedia.length) gsap.from(heroMedia, { y: desktop ? 26 : 12, duration: 1.1, ease: "power3.out", clearProps: "transform" });
         select(".reveal").forEach((item: HTMLElement) => {
           // Do not re-hide content already read or restored by browser Back.
           if (item.getBoundingClientRect().top < window.innerHeight) return;
@@ -91,9 +93,8 @@ export function usePortfolioMotion(rootRef: RefObject<HTMLDivElement | null>, pa
           cleanups.forEach((cleanup) => cleanup());
         };
       }, root);
-      dispose = () => mm.revert();
     };
-    void initialize().catch(() => { /* HTML and controls stay usable without animation. */ });
+    void initialize().catch(() => { dispose(); });
     return () => { cancelled = true; dispose(); };
   }, [rootRef, paused]);
 }

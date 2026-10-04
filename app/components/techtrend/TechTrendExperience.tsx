@@ -23,11 +23,12 @@ function ScreenViewer({ active, select, close }: { active: number; select: (inde
 
   return (
     <dialog ref={dialogRef} className="tt-viewer" aria-labelledby="tt-viewer-title" onCancel={(event) => { event.preventDefault(); close(); }} onClick={(event) => { if (event.target === event.currentTarget) close(); }} onKeyDown={(event) => {
+      if (event.defaultPrevented || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
       if (event.key === "ArrowLeft" || event.key === "ArrowRight") { event.preventDefault(); step(event.key === "ArrowRight" ? 1 : -1); }
     }}>
       <div className="tt-viewer-panel">
         <header><div><small>TechTrend / Original design</small><h2 id="tt-viewer-title">{screen.label}</h2></div><button type="button" autoFocus onClick={close} aria-label="Close screen viewer">Close ×</button></header>
-        <div className="tt-viewer-image" onTouchStart={(event) => { swipe.current = { x: event.touches[0].clientX, y: event.touches[0].clientY }; }} onTouchEnd={(event) => {
+        <div className="tt-viewer-image" onTouchStart={(event) => { swipe.current = event.touches.length === 1 ? { x: event.touches[0].clientX, y: event.touches[0].clientY } : null; }} onTouchCancel={() => { swipe.current = null; }} onTouchEnd={(event) => {
           if (swipe.current) {
             const dx = event.changedTouches[0].clientX - swipe.current.x;
             const dy = event.changedTouches[0].clientY - swipe.current.y;
@@ -64,6 +65,8 @@ export default function TechTrendExperience({ children }: { children: ReactNode 
     let refreshFrame = 0;
     const initialize = async () => {
       if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+      await document.fonts?.ready;
+      if (cancelled) return;
       const [{ default: gsap }, { ScrollTrigger }] = await Promise.all([import("gsap"), import("gsap/ScrollTrigger")]);
       if (cancelled || !rootRef.current) return;
       gsap.registerPlugin(ScrollTrigger);
@@ -99,6 +102,7 @@ export default function TechTrendExperience({ children }: { children: ReactNode 
           const viewport = root.querySelector<HTMLElement>(".tt-discovery-viewport");
           if (discovery && track && viewport) {
             discovery.classList.add("tt-motion-wide");
+            if (discovery.offsetHeight <= window.innerHeight - 130) {
             const distance = () => Math.max(0, track.scrollWidth - viewport.clientWidth);
             const tween = gsap.to(track, { x: () => -distance(), ease: "none", scrollTrigger: { trigger: discovery, start: "top 105px", end: () => `+=${Math.max(distance() * 1.12, 1)}`, pin: true, scrub: 0.65, anticipatePin: 1, invalidateOnRefresh: true } });
             const focus = (event: FocusEvent) => {
@@ -109,13 +113,16 @@ export default function TechTrendExperience({ children }: { children: ReactNode 
               window.scrollTo({ top: trigger.start + fraction * (trigger.end - trigger.start), behavior: "instant" });
             };
             track.addEventListener("focusin", focus);
-            cleanup.push(() => { track.removeEventListener("focusin", focus); discovery.classList.remove("tt-motion-wide"); });
+            cleanup.push(() => track.removeEventListener("focusin", focus));
             gsap.fromTo(discovery.querySelector(".tt-horizontal-progress span"), { scaleX: 0 }, { scaleX: 1, ease: "none", scrollTrigger: { trigger: discovery, start: "top 105px", end: () => `+=${Math.max(distance() * 1.12, 1)}`, scrub: 0.3 } });
+            } else discovery.classList.remove("tt-motion-wide");
+            cleanup.push(() => discovery.classList.remove("tt-motion-wide"));
           }
           const purchase = root.querySelector<HTMLElement>(".tt-purchase-shell");
           const frames = purchase?.querySelectorAll<HTMLElement>(".tt-purchase-stack .tt-screen");
           if (purchase && frames?.length) {
             purchase.classList.add("tt-purchase-motion");
+            if (purchase.offsetHeight <= window.innerHeight - 130) {
             gsap.set(frames, { autoAlpha: 0 });
             gsap.set(frames[0], { autoAlpha: 1 });
             const timeline = gsap.timeline({ scrollTrigger: { trigger: purchase, start: "top 105px", end: "+=1900", pin: true, scrub: 0.65, anticipatePin: 1 } });
@@ -125,6 +132,7 @@ export default function TechTrendExperience({ children }: { children: ReactNode 
               timeline.fromTo(frame, { autoAlpha: 0, y: 35, scale: 0.94 }, { autoAlpha: 1, y: 0, scale: 1, duration: 0.65, ease: "power2.out" }, index);
             });
             timeline.to({}, { duration: 0.45 });
+            } else purchase.classList.remove("tt-purchase-motion");
             cleanup.push(() => purchase.classList.remove("tt-purchase-motion"));
           }
         }

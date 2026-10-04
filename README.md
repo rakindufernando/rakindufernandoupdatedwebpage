@@ -5,7 +5,7 @@ The complete portfolio, with a five-category homepage gateway and dedicated proj
 ## Run in VS Code
 
 1. Install Node.js 22.13 or newer.
-2. Extract this ZIP and open the `rakindufernandoupdatedwebpage-main` folder in VS Code.
+2. Extract this ZIP and open the folder containing `package.json` in VS Code.
 3. Open the terminal in that folder and run `npm ci`.
 4. Run `npm run dev`.
 5. Open the local address printed in the terminal.
@@ -41,6 +41,9 @@ These commands work in a normal Windows, macOS or Linux terminal. Do not use Liv
 - `app/work/[category]/page.tsx` selects each collection and supplies SEO metadata.
 - `app/components/CategoryExperience.tsx` displays the category hero and project layouts.
 - `app/components/ProjectGallery.tsx` provides the accessible project dialog, thumbnails, arrows and touch swipes.
+- `app/work/ui-ux-design/techtrend/page.tsx` presents the complete TechTrend case study with all 28 original screens, YouTube and Figma.
+- `app/work/software-development/pos-system/page.tsx` presents the POS case study with all nine original screenshots and its demonstration video.
+- `app/components/case-study/ScreenGallery.tsx` provides the POS screenshot viewer and browser history integration.
 - `app/components/PortfolioShell.tsx`, `Navigation.tsx` and `SiteLink.tsx` provide consistent navigation and page framing.
 - `app/components/usePortfolioMotion.ts` and `Scene.tsx` manage motion and cleanup.
 - `app/globals.css` holds the visual system and responsive styles.
@@ -55,7 +58,7 @@ The native dialog traps keyboard focus, makes the page behind it inert and retur
 
 ## Preview
 
-Open `preview/index.html` to view captured desktop and mobile screenshots without installing dependencies. Run the app to experience the live scrolling, hover, parallax and gallery interactions.
+Open `preview/index.html` to view current desktop case-study screenshots and the retained earlier category captures without installing dependencies. Run the app to experience the scrolling, hover, parallax and gallery interactions.
 
 The main accent is electric blue `#00F0FF`. Developer terminal visuals, a restrained node field, scroll depth, pointer perspective and magnetic controls extend the original design. Use the Pause motion control or your system reduced-motion preference to stop animation.
 

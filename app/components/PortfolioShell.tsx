@@ -30,7 +30,7 @@ export default function PortfolioShell({ children, categoryPage = false, persona
     <div ref={rootRef} data-motion={paused ? "paused" : "enabled"} className={`site-shell ${categoryPage ? "category-page" : ""} ${personality}`}>
       <a className="skip-link" href="#main-content">Skip to content</a>
       <Scene paused={paused} />
-      <button className="motion-toggle" aria-pressed={paused} onClick={() => setPaused((value) => !value)} aria-label="Pause animations"><span aria-hidden="true">{paused ? "▷" : "Ⅱ"}</span> {paused ? "Resume motion" : "Pause motion"}</button>
+      <button className="motion-toggle" aria-pressed={paused} onClick={() => setPaused((value) => !value)} aria-label={paused ? "Resume motion" : "Pause motion"}><span aria-hidden="true">{paused ? "▷" : "Ⅱ"}</span> {paused ? "Resume motion" : "Pause motion"}</button>
       <div className="noise" aria-hidden="true" />
       <div className="scroll-progress" aria-hidden="true" />
       <Navigation categoryPage={categoryPage} />

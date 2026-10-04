@@ -8,7 +8,7 @@
 
 1. Add your production property in Google Search Console. A domain property uses DNS verification. For a URL-prefix property you can instead copy the Google HTML verification token into `googleSiteVerification` in `app/lib/site-config.json` and rebuild.
 2. Deploy, then complete the ownership verification in your Google account.
-3. Submit `/sitemap.xml`. It lists the homepage and the five category pages. Homepage sections and project gallery fragments belong to these pages, rather than being duplicate sitemap entries.
+3. Submit `/sitemap.xml`. It lists all eight canonical pages, including the homepage, five categories, TechTrend and POS. Homepage sections and project gallery fragments belong to these pages, rather than being duplicate sitemap entries. The legacy `/ecommerce-app.html` and `/pos_system.html` URLs redirect to their respective case studies.
 4. Inspect the homepage and category URLs in Search Console and request indexing when appropriate.
 5. Monitor indexing, structured data and Core Web Vitals after real visitors supply enough field data.
 

@@ -15,6 +15,32 @@ async function loadComponent(path, globals, modules) {
   return exports;
 }
 
+test('failed motion initialization reverts partially installed animations', async () => {
+  let reverted = 0;
+  const gsap = { registerPlugin() {}, matchMedia: () => ({ add: () => { throw new Error('Simulated initialization failure'); }, revert: () => reverted++ }) };
+  const { usePortfolioMotion } = await loadComponent('../app/components/usePortfolioMotion.ts', {}, {
+    react: { useEffect: effect => effect() },
+    gsap: { __esModule: true, default: gsap }, 'gsap/ScrollTrigger': { ScrollTrigger: {} },
+  });
+  usePortfolioMotion({ current: {} });
+  await new Promise(setImmediate);
+  assert.equal(reverted, 1);
+});
+
+for (const paused of [false, true]) {
+  test(`POS ${paused ? 'paused' : 'reduced motion'} never imports GSAP`, async () => {
+    const { default: POSExperience } = await loadComponent('../app/components/pos/POSExperience.tsx', { window: { matchMedia: () => ({ matches: true }) }, cancelAnimationFrame() {} }, {
+      react: { useRef: () => ({ current: {} }), useContext: () => paused, useEffect: effect => effect() },
+      'react/jsx-runtime': { jsx: () => null, jsxs: () => null },
+      '../MotionPreference': { MotionPreference: {} },
+      '../case-study/ScreenGallery': { default: () => null },
+      '../../lib/pos-screens.json': { screens: [] },
+    });
+    POSExperience({ children: null });
+    await new Promise(setImmediate);
+  });
+}
+
 test('reduced motion never initializes or imports the Three.js renderer', async () => {
   let cleanup;
   let fallback = false;

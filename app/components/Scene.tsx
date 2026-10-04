@@ -129,10 +129,11 @@ export default function Scene({ paused = false }: { paused?: boolean } = {}) {
       window.addEventListener("resize", resize);
 
       let frame = 0;
+      let contextLost = false;
       let lastFrame = 0;
       const clock = new THREE.Clock();
       const animate = (now = 0) => {
-        if (document.hidden || cancelled) return;
+        if (document.hidden || cancelled || contextLost) return;
         frame = requestAnimationFrame(animate);
         if (now - lastFrame < (mobile ? 1000 / 30 : 1000 / 60 - 0.8)) return;
         lastFrame = now;
@@ -148,7 +149,7 @@ export default function Scene({ paused = false }: { paused?: boolean } = {}) {
         renderer.render(scene, camera);
       };
       const visibility = () => { cancelAnimationFrame(frame); if (!document.hidden) animate(); };
-      const lost = (event: Event) => { event.preventDefault(); cancelAnimationFrame(frame); canvas.classList.add("webgl-unavailable"); };
+      const lost = (event: Event) => { event.preventDefault(); contextLost = true; cancelAnimationFrame(frame); canvas.classList.add("webgl-unavailable"); };
       document.addEventListener("visibilitychange", visibility);
       canvas.addEventListener("webglcontextlost", lost);
       animate();
@@ -186,4 +187,3 @@ export default function Scene({ paused = false }: { paused?: boolean } = {}) {
 
   return <canvas ref={canvasRef} className="webgl-scene" aria-hidden="true" />;
 }
-

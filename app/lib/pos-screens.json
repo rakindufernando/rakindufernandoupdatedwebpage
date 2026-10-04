@@ -1,0 +1,85 @@
+{
+  "screens": [
+    {
+      "id": "pos-screen-01",
+      "label": "Welcome Screen",
+      "src": "/media/pos-system/screen-01.jpg",
+      "original": "Welcome_POS.jpg",
+      "sha": "2dd8d954e50f273be2fd5fee48b0ce1de0c84fac",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "pos-screen-02",
+      "label": "Login Screen",
+      "src": "/media/pos-system/screen-02.jpg",
+      "original": "Login Screen POS.jpg",
+      "sha": "e2b5a7f2602d22861cf9af3be77a123a7a98da73",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "pos-screen-03",
+      "label": "Cashier Welcome",
+      "src": "/media/pos-system/screen-03.jpg",
+      "original": "Cashier welcome page POS.jpg",
+      "sha": "38fc29cfea7fcc5c4d81595c8264f90803d0616c",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "pos-screen-04",
+      "label": "Cashier Transaction",
+      "src": "/media/pos-system/screen-04.jpg",
+      "original": "Cashierpage.jpg",
+      "sha": "e87576db48e550990899a913cf66f81c6aa2e0fe",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "pos-screen-05",
+      "label": "Admin Dashboard",
+      "src": "/media/pos-system/screen-05.jpg",
+      "original": "Admin Dashboard.jpg",
+      "sha": "2c49e14cdf9beb160ac7fd1a8c4d245c81d93b17",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "pos-screen-06",
+      "label": "Product Management",
+      "src": "/media/pos-system/screen-06.jpg",
+      "original": "Product Management.jpg",
+      "sha": "99e0d2af93e776cdd0235548484e20359ecdb8a6",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "pos-screen-07",
+      "label": "Inventory Page",
+      "src": "/media/pos-system/screen-07.jpg",
+      "original": "Inventory Page.jpg",
+      "sha": "5beb2682862cc0293a1a2a4ae40eeee8ce34eda6",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "pos-screen-08",
+      "label": "Sales Transactions",
+      "src": "/media/pos-system/screen-08.jpg",
+      "original": "Salestransactions.jpg",
+      "sha": "2410de62181b897e0f8beb27df514f59b86ccb4a",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "pos-screen-09",
+      "label": "User Management",
+      "src": "/media/pos-system/screen-09.jpg",
+      "original": "User management.jpg",
+      "sha": "2accdbfc534605602341dc5b7fad12052414c837",
+      "width": 1920,
+      "height": 1080
+    }
+  ]
+}

@@ -22,7 +22,7 @@ export default function Navigation({ categoryPage = false }: { categoryPage?: bo
   }, [open]);
 
   return (
-    <nav className="nav-wrap" aria-label="Primary navigation" ref={navRef}>
+    <nav className="nav-wrap" aria-label="Primary navigation" ref={navRef} onBlur={(event) => { if (!event.currentTarget.contains(event.relatedTarget)) setOpen(false); }}>
       <Link className="brand magnetic" href="/#home" aria-label="Rakindu Fernando home" onClick={() => setOpen(false)}><span>R</span>F</Link>
       <button ref={buttonRef} className="menu-button" onClick={() => setOpen(!open)} aria-expanded={open} aria-controls="nav-links"><span>{open ? "Close" : "Menu"}</span><i aria-hidden="true" /></button>
       <div id="nav-links" className={`nav-links ${open ? "is-open" : ""}`}>
