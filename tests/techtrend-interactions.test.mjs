@@ -8,6 +8,27 @@ const data = JSON.parse(await readFile(new URL('../app/lib/techtrend-screens.jso
 const source = await readFile(new URL('../app/components/techtrend/TechTrendExperience.tsx', import.meta.url), 'utf8');
 const { outputText } = ts.transpileModule(source, { compilerOptions: { module: ts.ModuleKind.CommonJS, jsx: ts.JsxEmit.ReactJSX, target: ts.ScriptTarget.ES2020 } });
 
+test('Figma remains optional and original screenshots stay available when the external preview is opened and closed', async () => {
+  const source = await readFile(new URL('../app/components/techtrend/FigmaPreview.tsx', import.meta.url), 'utf8');
+  const { outputText } = ts.transpileModule(source, { compilerOptions: { module: ts.ModuleKind.CommonJS, jsx: ts.JsxEmit.ReactJSX, target: ts.ScriptTarget.ES2020 } });
+  let interactive = false;
+  const jsx = (type,props) => ({type,props});
+  const modules = {react:{useState:()=>[interactive,value=>{interactive=typeof value==='function'?value(interactive):value;}]},'react/jsx-runtime':{jsx,jsxs:jsx},'../../lib/techtrend-screens.json':data};
+  const exports = {};
+  vm.runInNewContext(outputText,{exports,require:name=>{assert.ok(name in modules,name);return modules[name];}});
+  const flatten = node => !node || typeof node !== 'object' ? [] : [node,...[node.props?.children].flat(Infinity).flatMap(flatten)];
+  const render = () => flatten(exports.default({embedUrl:'https://embed.figma.com/design/test'}));
+  let nodes=render();assert.equal(nodes.filter(n=>n.type==='iframe').length,0);
+  assert.equal(nodes.filter(n=>n.type==='img').length,3);
+  for(const link of nodes.filter(n=>n.type==='a'))assert.ok(data.screens.some(s=>s.id===link.props['data-screen-open']&&s.src===link.props.href));
+  nodes.find(n=>n.type==='button').props.onClick();nodes=render();
+  assert.equal(nodes.find(n=>n.type==='iframe').props.src,'https://embed.figma.com/design/test');
+  assert.equal(nodes.filter(n=>n.type==='img').length,3);
+  assert.equal(nodes.find(n=>n.type==='button').props['aria-expanded'],true);
+  nodes.find(n=>n.type==='button').props.onClick();nodes=render();
+  assert.equal(nodes.filter(n=>n.type==='iframe').length,0);assert.equal(nodes.filter(n=>n.type==='img').length,3);
+});
+
 function harness(hash = '#screens') {
   let selected = null;
   let mounted = false;

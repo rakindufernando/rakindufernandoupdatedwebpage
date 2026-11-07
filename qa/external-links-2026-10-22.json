@@ -1,0 +1,180 @@
+{
+  "checkedAt": "2026-10-22T16:11:46.411467+00:00",
+  "method": "Read-only HTTP GET of all 22 non-collection external destinations from the existing portfolio audit. All 28 Facebook collection dates are separately evidenced in facebook-publication-dates-2026-10-22.json. No external content modified. HTTP success does not establish video playback or access to private Figma designs.",
+  "external": [
+    {
+      "url": "https://rakindufernando.lk/ecommerce-app.html",
+      "status": 200,
+      "finalUrl": "https://rakindufernando.lk/ecommerce-app.html",
+      "title": "TechTrend - Rakindu Fernando",
+      "error": null,
+      "verification": "HTTP response and page title only; playback and account permissions not established"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=9hmEK4XXKAI&t=5s",
+      "status": 200,
+      "finalUrl": "https://www.youtube.com/watch?v=9hmEK4XXKAI&t=5s",
+      "title": "බක්මහ උළෙල 2025 - YouTube",
+      "error": null,
+      "verification": "HTTP response and page title only; playback and account permissions not established"
+    },
+    {
+      "url": "https://youtu.be/4tqipGD8lFk",
+      "status": 200,
+      "finalUrl": "https://www.youtube.com/watch?v=4tqipGD8lFk&feature=youtu.be",
+      "title": "Crowned Queens | RAKI STUDIOS - YouTube",
+      "error": null,
+      "verification": "HTTP response and page title only; playback and account permissions not established"
+    },
+    {
+      "url": "https://youtu.be/yco0w90Bz-I",
+      "status": 200,
+      "finalUrl": "https://www.youtube.com/watch?v=yco0w90Bz-I&feature=youtu.be",
+      "title": "St.Sebastian's Church Moratuwa | 150th Jubilee Celebration 2025 | Procession | Final Blessing ❤️🤍 - YouTube",
+      "error": null,
+      "verification": "HTTP response and page title only; playback and account permissions not established"
+    },
+    {
+      "url": "https://youtu.be/9UI1FGFzTL8",
+      "status": 200,
+      "finalUrl": "https://www.youtube.com/watch?v=9UI1FGFzTL8&feature=youtu.be",
+      "title": "Wedding Surprise Dance 🕺🏻💃🏻 | Disni & Dilanka Wedding 💍 | RAKI STUDIOS - YouTube",
+      "error": null,
+      "verification": "HTTP response and page title only; playback and account permissions not established"
+    },
+    {
+      "url": "https://youtu.be/e6YeyzdLJKc",
+      "status": 200,
+      "finalUrl": "https://www.youtube.com/watch?v=e6YeyzdLJKc&feature=youtu.be",
+      "title": "Adawan Wu Denethin Galana | අඩවන් වූ දෙනෙතින් ගලනා | HNB වෙසක් කලාපය 2024 - YouTube",
+      "error": null,
+      "verification": "HTTP response and page title only; playback and account permissions not established"
+    },
+    {
+      "url": "https://youtu.be/ixzpTfnw1x4",
+      "status": 200,
+      "finalUrl": "https://www.youtube.com/watch?v=ixzpTfnw1x4&feature=youtu.be",
+      "title": "Dileepa & Tharindu's Church Wedding Day - YouTube",
+      "error": null,
+      "verification": "HTTP response and page title only; playback and account permissions not established"
+    },
+    {
+      "url": "https://rakindufernando.lk/pos_system.html",
+      "status": 200,
+      "finalUrl": "https://rakindufernando.lk/pos_system.html",
+      "title": "POS System - Rakindu Fernando",
+      "error": null,
+      "verification": "HTTP response and page title only; playback and account permissions not established"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=Xn4UksdznjQ",
+      "status": 200,
+      "finalUrl": "https://www.youtube.com/watch?v=Xn4UksdznjQ",
+      "title": "St. Joseph's Church Uyana Moratuwa - YouTube",
+      "error": null,
+      "verification": "HTTP response and page title only; playback and account permissions not established"
+    },
+    {
+      "url": "https://rakindufernando.lk/photography_rakistudios.html",
+      "status": 200,
+      "finalUrl": "https://rakindufernando.lk/photography_rakistudios.html",
+      "title": "Photography – Rakindu Fernando",
+      "error": null,
+      "verification": "HTTP response and page title only; playback and account permissions not established"
+    },
+    {
+      "url": "https://github.com/rakindufernando",
+      "status": 200,
+      "finalUrl": "https://github.com/rakindufernando",
+      "title": "rakindufernando (Rakindu Fernando) · GitHub",
+      "error": null,
+      "verification": "HTTP response and page title only; playback and account permissions not established"
+    },
+    {
+      "url": "https://www.linkedin.com/in/rakindu-fernando-78a665233",
+      "status": 999,
+      "error": "HTTP Error 999: Unknown",
+      "verification": "Unverified external destination; original URL preserved"
+    },
+    {
+      "url": "https://www.instagram.com/_rakinduu_/",
+      "status": 200,
+      "finalUrl": "https://www.instagram.com/_rakinduu_/",
+      "title": "Rakindu Fernando (@_rakinduu_) • Instagram photos and videos",
+      "error": null,
+      "verification": "HTTP response and page title only; playback and account permissions not established"
+    },
+    {
+      "url": "https://www.facebook.com/rakindu.fernando",
+      "status": 200,
+      "finalUrl": "https://www.facebook.com/rakindu.fernando",
+      "title": "Rakindu Fernando",
+      "error": null,
+      "verification": "HTTP response and page title only; playback and account permissions not established"
+    },
+    {
+      "url": "https://www.youtube.com/@rakistudios",
+      "status": 200,
+      "finalUrl": "https://www.youtube.com/@rakistudios",
+      "title": "RAKI STUDIOS - YouTube",
+      "error": null,
+      "verification": "HTTP response and page title only; playback and account permissions not established"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=mfne3iy8b4Q",
+      "status": 200,
+      "finalUrl": "https://www.youtube.com/watch?v=mfne3iy8b4Q",
+      "title": "🚀 Excited to share my latest UI/UX design prototype! 🎨 - YouTube",
+      "error": null,
+      "verification": "HTTP response and page title only; playback and account permissions not established"
+    },
+    {
+      "url": "https://www.youtube.com/embed/mfne3iy8b4Q",
+      "status": 200,
+      "finalUrl": "https://www.youtube.com/embed/mfne3iy8b4Q",
+      "title": "YouTube",
+      "error": null,
+      "verification": "HTTP response and page title only; playback and account permissions not established"
+    },
+    {
+      "url": "https://www.figma.com/design/qOxPxrN0djjVSwvBCW0I1j/Protltypes-Of-TechTrend-70793?node-id=0-1",
+      "status": 200,
+      "finalUrl": "https://www.figma.com/design/qOxPxrN0djjVSwvBCW0I1j/Protltypes-Of-TechTrend-70793?node-id=0-1",
+      "title": "Site Unavailable",
+      "error": null,
+      "verification": "Unverified external destination; service returned Site Unavailable despite HTTP 200. Original URL preserved."
+    },
+    {
+      "url": "https://embed.figma.com/design/qOxPxrN0djjVSwvBCW0I1j/Protltypes-Of-TechTrend-70793?node-id=0-1&embed-host=share",
+      "status": 200,
+      "finalUrl": "https://embed.figma.com/design/qOxPxrN0djjVSwvBCW0I1j/Protltypes-Of-TechTrend-70793?node-id=0-1&embed-host=share",
+      "title": "Site Unavailable",
+      "error": null,
+      "verification": "Unverified external destination; service returned Site Unavailable despite HTTP 200. Original URL preserved."
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=-3z3Zg9n6jM",
+      "status": 200,
+      "finalUrl": "https://www.youtube.com/watch?v=-3z3Zg9n6jM",
+      "title": "🚀 Excited to share my latest software development project! 💻 - YouTube",
+      "error": null,
+      "verification": "HTTP response and page title only; playback and account permissions not established"
+    },
+    {
+      "url": "https://www.youtube.com/embed/-3z3Zg9n6jM?si=2nx-h8SUCLwJFOWh",
+      "status": 200,
+      "finalUrl": "https://www.youtube.com/embed/-3z3Zg9n6jM?si=2nx-h8SUCLwJFOWh",
+      "title": "YouTube",
+      "error": null,
+      "verification": "HTTP response and page title only; playback and account permissions not established"
+    },
+    {
+      "url": "https://web.facebook.com/rakindu.fernando",
+      "status": 200,
+      "finalUrl": "https://www.facebook.com/login/?next=https%3A%2F%2Fweb.facebook.com%2Frakindu.fernando&_rdc=1&_rdr",
+      "title": "Facebook",
+      "error": null,
+      "verification": "HTTP response and page title only; playback and account permissions not established"
+    }
+  ]
+}

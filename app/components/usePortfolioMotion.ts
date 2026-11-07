@@ -19,6 +19,7 @@ export function usePortfolioMotion(rootRef: RefObject<HTMLDivElement | null>, pa
         if (reduced) return;
         const select = gsap.utils.selector(root);
         const cleanups: (() => void)[] = [];
+        let active = true;
         // Keep the LCP heading and essential text visible from the first paint.
         const heroMedia = select(".hero-interface, .category-hero-image");
         if (heroMedia.length) gsap.from(heroMedia, { y: desktop ? 26 : 12, duration: 1.1, ease: "power3.out", clearProps: "transform" });
@@ -78,16 +79,19 @@ export function usePortfolioMotion(rootRef: RefObject<HTMLDivElement | null>, pa
         }
         // Coalesce image-load refreshes so a large collection cannot thrash layout.
         let refreshFrame = 0;
-        const refresh = () => { cancelAnimationFrame(refreshFrame); refreshFrame = requestAnimationFrame(() => { if (!cancelled) ScrollTrigger.refresh(); }); };
+        const refresh = () => { cancelAnimationFrame(refreshFrame); refreshFrame = requestAnimationFrame(() => { if (!cancelled && active) ScrollTrigger.refresh(); }); };
         root.addEventListener("load", refresh, true);
-        document.fonts?.ready.then(() => { if (!cancelled) refresh(); });
+        document.fonts?.ready.then(() => { if (!cancelled && active) refresh(); });
         const observer = new IntersectionObserver((entries) => {
           entries.forEach((entry) => entry.target.classList.toggle("ambient-active", entry.isIntersecting));
         });
         select(".developer-visual").forEach((item: HTMLElement) => observer.observe(item));
         const visibility = () => root.classList.toggle("document-hidden", document.hidden);
+        visibility();
         document.addEventListener("visibilitychange", visibility);
         return () => {
+          active = false;
+          root.classList.remove("document-hidden");
           cancelAnimationFrame(refreshFrame); root.removeEventListener("load", refresh, true);
           observer.disconnect(); document.removeEventListener("visibilitychange", visibility);
           cleanups.forEach((cleanup) => cleanup());

@@ -40,7 +40,15 @@ const worker = {
       }, allowedWidths);
     }
 
-    return handler.fetch(request, env, ctx);
+    const response = await handler.fetch(request, env, ctx);
+    // HTML and RSC name content-hashed chunks from this exact deployment.
+    // Do not let browsers heuristically reuse an obsolete application shell.
+    if (/^(text\/html|text\/x-component)\b/i.test(response.headers.get("content-type") ?? "")) {
+      const headers = new Headers(response.headers);
+      headers.set("Cache-Control", "no-store");
+      return new Response(response.body, { status: response.status, statusText: response.statusText, headers });
+    }
+    return response;
   },
 };
 

@@ -1,0 +1,262 @@
+{
+  "date": "2026-11-03",
+  "baseSourceCommit": "28e0a977730a88d74f8a95dfe3e9f8eb179f3ef1",
+  "footer": "DESIGNED AND DEVELOPED BY RAKINDU FERNANDO WITH OPENAI",
+  "validation": {
+    "build": "passed",
+    "lint": "passed",
+    "typecheck": "passed",
+    "tests": {
+      "passed": 87,
+      "failed": 0
+    },
+    "artifact": "passed"
+  },
+  "responsive": {
+    "browser": "Chromium",
+    "widths": [
+      375,
+      430,
+      768,
+      1024,
+      1440,
+      1920
+    ],
+    "routes": [
+      "/",
+      "/work/ui-ux-design",
+      "/work/software-development",
+      "/work/graphic-design",
+      "/work/videography",
+      "/work/photography",
+      "/work/ui-ux-design/techtrend",
+      "/work/software-development/pos-system",
+      "/photography_rakistudios.html"
+    ],
+    "checks": 54,
+    "overflowFailures": 0,
+    "footerFailures": 0,
+    "missingHeadingFailures": 0,
+    "brokenLoadedImages": 0,
+    "method": "Same-origin responsive iframe at each viewport width, font readiness and layout settling; actual browser DOM checks"
+  },
+  "links": {
+    "renderedLinkOccurrences": 357,
+    "uniqueInternal": 124,
+    "uniqueExternal": 37,
+    "externalResponses": [
+      {
+        "url": "https://github.com/rakindufernando",
+        "status": 200,
+        "finalUrl": "https://github.com/rakindufernando"
+      },
+      {
+        "url": "https://www.linkedin.com/in/rakindu-fernando-78a665233",
+        "status": 999,
+        "note": "HTTP Error 999: Unknown"
+      },
+      {
+        "url": "https://www.instagram.com/_rakinduu_/",
+        "status": 200,
+        "finalUrl": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2F_rakinduu_%2F&is_from_rle"
+      },
+      {
+        "url": "https://www.facebook.com/rakindu.fernando",
+        "status": 200,
+        "finalUrl": "https://www.facebook.com/rakindu.fernando"
+      },
+      {
+        "url": "https://www.youtube.com/@rakistudios",
+        "status": 200,
+        "finalUrl": "https://www.youtube.com/@rakistudios"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=mfne3iy8b4Q",
+        "status": 200,
+        "finalUrl": "https://www.youtube.com/watch?v=mfne3iy8b4Q"
+      },
+      {
+        "url": "https://www.figma.com/design/qOxPxrN0djjVSwvBCW0I1j/Protltypes-Of-TechTrend-70793?node-id=0-1",
+        "status": 403,
+        "note": "HTTP Error 403: Forbidden"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=-3z3Zg9n6jM",
+        "status": 200,
+        "finalUrl": "https://www.youtube.com/watch?v=-3z3Zg9n6jM"
+      },
+      {
+        "url": "https://www.facebook.com/share/p/1F7EiK29RG/",
+        "status": 200,
+        "finalUrl": "https://www.facebook.com/RakinduFernandoPhotography/posts/pfbid0XGJTTxGHDgoMozFmJ7dBSmPymBvSqJDkFB6Ga4AeoJxB5PGSa2XoRichqknpftoZl?rdid=Ok69Xx5nWR6aSIir&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2Fp%2F1F7EiK29RG%2F"
+      },
+      {
+        "url": "https://www.facebook.com/share/p/1Gb9KXcDtJ/",
+        "status": 200,
+        "finalUrl": "https://www.facebook.com/RakinduFernandoPhotography/posts/pfbid0a3VjvKtjLF3befdSqFCaih4XfXBHTBPAx3xEYf6727NyvfK2BPTo6tEU16ygkHxil?rdid=vCuLx379Zo0hhVQW&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2Fp%2F1Gb9KXcDtJ%2F"
+      },
+      {
+        "url": "https://web.facebook.com/share/p/1ZpH4fgNsw/",
+        "status": 200,
+        "finalUrl": "https://www.facebook.com/RakinduFernandoPhotography/posts/pfbid02nriPgiVNmbkCMB7v7ne1XPD9ze7kVNkt4JwXYzxRfpdGgNmgHF8b4o47pLouS6gwl?rdid=DIB1o3rS00t7OzD0&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2Fp%2F1ZpH4fgNsw%2F%3F_rdc%3D1%26_rdr"
+      },
+      {
+        "url": "https://web.facebook.com/share/p/1YUwYprarm/",
+        "status": 200,
+        "finalUrl": "https://www.facebook.com/RakinduFernandoPhotography/posts/pfbid02QBw9Y2sjy6ynRnpyku9SZbB5W4j4JQLJUz3FfQttah1HDG8voxwxsGsWSeAZsGdrl?rdid=Dc8IiEUHs5yuB6Wa&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2Fp%2F1YUwYprarm%2F%3F_rdc%3D1%26_rdr"
+      },
+      {
+        "url": "https://web.facebook.com/share/p/1Ygo8y42uw/",
+        "status": 200,
+        "finalUrl": "https://www.facebook.com/RakinduFernandoPhotography/posts/pfbid023fKpmK7f3QcyeW6YZFLTskpLK4n1wWYuJzLigzFq6HxHA2wnwGwEa31DN9hhuRwGl?rdid=oNX2guUD10FcmitC&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2Fp%2F1Ygo8y42uw%2F%3F_rdc%3D1%26_rdr"
+      },
+      {
+        "url": "https://web.facebook.com/share/p/1ArbMBdEZn/",
+        "status": 200,
+        "finalUrl": "https://www.facebook.com/RakinduFernandoPhotography/posts/pfbid0234vZBUNecHphvrXJHe83eZAKFstvAKzrvn42xsyJYCu7XMFiyebAuqsGLquhVXNPl?rdid=tNmUJV6Vy7I8xnBc&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2Fp%2F1ArbMBdEZn%2F%3F_rdc%3D1%26_rdr"
+      },
+      {
+        "url": "https://web.facebook.com/share/p/1C2CUNmcW6/",
+        "status": 200,
+        "finalUrl": "https://www.facebook.com/RakinduFernandoPhotography/posts/pfbid02jrCPQ64d5RMG23Vu6QcPUim6oKHcDP17LDS3RUG8FU37vjiSmL8a7bkSjRKJuWFXl?rdid=U8roCIphWG5pAJhN&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2Fp%2F1C2CUNmcW6%2F%3F_rdc%3D1%26_rdr"
+      },
+      {
+        "url": "https://web.facebook.com/share/p/1Tia76xj9d/",
+        "status": 200,
+        "finalUrl": "https://www.facebook.com/RakinduFernandoPhotography/posts/pfbid08rkEmu5nn33ZFkZkpKQwVR6dVPe6cXX4ntbb1v5gUdZC8vhoysrXY64DFK86Doxsl?rdid=dVzoE00OywNm4g0R&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2Fp%2F1Tia76xj9d%2F%3F_rdc%3D1%26_rdr"
+      },
+      {
+        "url": "https://web.facebook.com/share/p/15f5GXmg9U/",
+        "status": 200,
+        "finalUrl": "https://www.facebook.com/RakinduFernandoPhotography/posts/pfbid02rf6ocwBg4RrNT2TcZ53mDFP7oa6zw3igdVhT3jfyfj6ny8u638tctYUej25wzXt1l?rdid=GmgaPstSh9nBRtRr&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2Fp%2F15f5GXmg9U%2F%3F_rdc%3D1%26_rdr"
+      },
+      {
+        "url": "https://web.facebook.com/share/p/1BLDsHE16v/",
+        "status": 200,
+        "finalUrl": "https://www.facebook.com/RakinduFernandoPhotography/posts/pfbid0FoQPB8nqg4nKZAuHhuz8GUrgaVhfjeJtUu4R4xKMDknoDsQPBZ9z51mfrG9KJweAl?rdid=tf9vI5ypX5KIh3gt&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2Fp%2F1BLDsHE16v%2F%3F_rdc%3D1%26_rdr"
+      },
+      {
+        "url": "https://www.facebook.com/share/p/1Crfd3y9it/?mibextid=wwXIfr",
+        "status": 200,
+        "finalUrl": "https://www.facebook.com/RakinduFernandoPhotography/posts/pfbid0uxW6TjyBmUb6myLmEL7r6mxhDk2wkGzc2UGtsQTLXL1gFntGXKVw2Sy25GTodWotl?mibextid=wwXIfr&rdid=n54RnxWEAOTYIGRF&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2Fp%2F1Crfd3y9it%2F%3Fmibextid%3DwwXIfr"
+      },
+      {
+        "url": "https://web.facebook.com/share/p/16ZFG1CrpH/",
+        "status": 200,
+        "finalUrl": "https://www.facebook.com/RakinduFernandoPhotography/posts/pfbid0ds8NszmvJypcWcNL8aggKAHXdExj3i6gVFgQtEQ3hN6NcbF6szxjAoeBkaW5uDfYl?rdid=vcXYAl15rdI63HxX&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2Fp%2F16ZFG1CrpH%2F%3F_rdc%3D1%26_rdr"
+      },
+      {
+        "url": "https://web.facebook.com/share/p/1EYwrdwxJP/",
+        "status": 200,
+        "finalUrl": "https://www.facebook.com/RakinduFernandoPhotography/posts/pfbid0W2hq2hKhN5fEP3ztuHFDmdeHxuVNvc8tAX4VDQvUPiocZL4QuDCtKzJuGjUFLVD7l?rdid=dQELWEgJI1tTXcTf&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2Fp%2F1EYwrdwxJP%2F%3F_rdc%3D1%26_rdr"
+      },
+      {
+        "url": "https://web.facebook.com/RakinduFernandoPhotography/posts/pfbid0LdduTBSXsQMYJQHNe8nvwFQ5omm7tpEsoE7dvar5oTmH44ppZfUgkqRmUK66ZRwQl",
+        "status": 200,
+        "finalUrl": "https://www.facebook.com/RakinduFernandoPhotography/posts/pfbid0LdduTBSXsQMYJQHNe8nvwFQ5omm7tpEsoE7dvar5oTmH44ppZfUgkqRmUK66ZRwQl?_rdc=1&_rdr"
+      },
+      {
+        "url": "https://web.facebook.com/RakinduFernandoPhotography/posts/pfbid0HXDrVcFx3QdYuE1hwcpRSTaBAs4hyfR2nWh8T6czrMDceRuH7CjPKuZABNbSBx2Ml",
+        "status": 200,
+        "finalUrl": "https://www.facebook.com/RakinduFernandoPhotography/posts/pfbid0HXDrVcFx3QdYuE1hwcpRSTaBAs4hyfR2nWh8T6czrMDceRuH7CjPKuZABNbSBx2Ml?_rdc=1&_rdr"
+      },
+      {
+        "url": "https://web.facebook.com/share/p/15SRDwE9LG/",
+        "status": 200,
+        "finalUrl": "https://www.facebook.com/RakinduFernandoPhotography/posts/pfbid02uwzwKxpd1ZECHXqj3wTkQ9k5A12NJ97hbYTfUkCU2ZbTv8xgB41gDZNSye82Cnebl?rdid=8NmCzyYs6QtHXh8M&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2Fp%2F15SRDwE9LG%2F%3F_rdc%3D1%26_rdr"
+      },
+      {
+        "url": "https://web.facebook.com/share/p/1ARRaEHtAB/",
+        "status": 200,
+        "finalUrl": "https://www.facebook.com/RakinduFernandoPhotography/posts/pfbid02rJncz1AVYPsvkrhXxifuSS6avRXMQ3Jv2m1MX33ubHYvfLPgH7xRHzkh1Y3jKdprl?rdid=1WMcv2DEuUnP5mXP&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2Fp%2F1ARRaEHtAB%2F%3F_rdc%3D1%26_rdr"
+      },
+      {
+        "url": "https://web.facebook.com/share/p/1JTETyMbp3/",
+        "status": 200,
+        "finalUrl": "https://www.facebook.com/RakinduFernandoPhotography/posts/pfbid02zTEJzk9Xfo2edfpSgicfLtX5wgNDTpd2FAKrrVGgn9dUzFbqMLF87HhUGnGgt8DWl?rdid=0VOKHbBpf2povyNj&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2Fp%2F1JTETyMbp3%2F%3F_rdc%3D1%26_rdr"
+      },
+      {
+        "url": "https://web.facebook.com/share/p/1FLb5XJk6A/",
+        "status": 200,
+        "finalUrl": "https://www.facebook.com/RakinduFernandoPhotography/posts/pfbid0T6LXHmaNwwj8yD7PM2duAkDzVk9pHTZAkGoBQQFHJHufK5zpV29hmWtPH42jXL7kl?rdid=3EK8gXf9GzbsEgYo&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2Fp%2F1FLb5XJk6A%2F%3F_rdc%3D1%26_rdr"
+      },
+      {
+        "url": "https://web.facebook.com/share/p/1L7QRj24WB/",
+        "status": 200,
+        "finalUrl": "https://www.facebook.com/RakinduFernandoPhotography/posts/pfbid02HHngwTXWRUkWGypjToYoQmGe9SLFggXSFW7e4D4kdDnzEaf8XfqTicaGgKtr46CCl?rdid=YY9YXcbwxQqytANq&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2Fp%2F1L7QRj24WB%2F%3F_rdc%3D1%26_rdr"
+      },
+      {
+        "url": "https://web.facebook.com/share/p/1BZaHS3KXZ/",
+        "status": 200,
+        "finalUrl": "https://www.facebook.com/RakinduFernandoPhotography/posts/pfbid02swuiqmBHzWM3D3ure92oRKVdUBzv7TjGJ1CgxBaAZhrRvGWZK8GXkTNoLRMXGGKtl?rdid=NkNnXhi02voQ7jb5&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2Fp%2F1BZaHS3KXZ%2F%3F_rdc%3D1%26_rdr"
+      },
+      {
+        "url": "https://web.facebook.com/share/p/1PdxYU9yvi/",
+        "status": 200,
+        "finalUrl": "https://www.facebook.com/RakinduFernandoPhotography/posts/pfbid02m5cvKQ28PVQom3X3swvbr5wwupnDv5ecc3GdsdriNtwn4SZHdJsri6EmiQUJzQgnl?rdid=TaR11MW1iEJ1m6HF&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2Fp%2F1PdxYU9yvi%2F%3F_rdc%3D1%26_rdr"
+      },
+      {
+        "url": "https://web.facebook.com/share/p/1AYMJcub7W/",
+        "status": 200,
+        "finalUrl": "https://www.facebook.com/RakinduFernandoPhotography/posts/pfbid0aq5hEXnKcfpmeAESXByMLT93EnV1U4a7J2265dtjQc6WeXuvNZWGjfzb6PdjPQoLl?rdid=cN6hkQ94EGiglAnL&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2Fp%2F1AYMJcub7W%2F%3F_rdc%3D1%26_rdr"
+      },
+      {
+        "url": "https://web.facebook.com/share/p/1678sJFTnb/",
+        "status": 200,
+        "finalUrl": "https://www.facebook.com/RakinduFernandoPhotography/posts/pfbid0385RRyM4ze2Hee3oCKT37VXFWWNKg3GL68k4X9QDAdTymAWLRvF6VUR8cFFi4CJPil?rdid=RQJIHhoyutesxxw8&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2Fp%2F1678sJFTnb%2F%3F_rdc%3D1%26_rdr"
+      },
+      {
+        "url": "https://web.facebook.com/share/p/1aE85REf3k/",
+        "status": 200,
+        "finalUrl": "https://www.facebook.com/RakinduFernandoPhotography/posts/pfbid028mB8nLh7zp5MaBQ2rqpna1Gy9qJo493Jug491zryFnVQS2rCicKBSFQm9AYFAXCnl?rdid=qzOz1DJXQQBq3ZgD&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2Fp%2F1aE85REf3k%2F%3F_rdc%3D1%26_rdr"
+      },
+      {
+        "url": "https://web.facebook.com/share/p/16LRiD9Bfh/",
+        "status": 200,
+        "finalUrl": "https://www.facebook.com/RakinduFernandoPhotography/posts/pfbid0nsv9oQLAFcSfhUohsfyRmSxgmWoC8hGYGRFUCS4nwU4tqXKrCRgymAVuQ2rppV3ml?rdid=PJAlT9NeMUsSmVX2&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2Fp%2F16LRiD9Bfh%2F%3F_rdc%3D1%26_rdr"
+      },
+      {
+        "url": "https://web.facebook.com/share/p/16RiZxXgqx/",
+        "status": 200,
+        "finalUrl": "https://www.facebook.com/RakinduFernandoPhotography/posts/pfbid0X7Pem2YLFEhgRfHhqSA7Q5LPcbfB7RfZsruAUFgX7fdsJuD9wS3VQcaxmrDBEJdil?rdid=JPK5uZQErMlbJvoq&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2Fp%2F16RiZxXgqx%2F%3F_rdc%3D1%26_rdr"
+      },
+      {
+        "url": "https://web.facebook.com/share/p/16HzPT2kVr/",
+        "status": 200,
+        "finalUrl": "https://www.facebook.com/RakinduFernandoPhotography/posts/pfbid02p68yUVj5mFN9tiRwVyEsixDwhSA3iA1PRAT2wBJiAfQUKaGG9pWjXWB4n5UdLDwzl?rdid=ItXRZl3sT8YE2zCW&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2Fp%2F16HzPT2kVr%2F%3F_rdc%3D1%26_rdr"
+      },
+      {
+        "url": "https://web.facebook.com/rakindu.fernando",
+        "status": 200,
+        "finalUrl": "https://www.facebook.com/login/?next=https%3A%2F%2Fweb.facebook.com%2Frakindu.fernando&_rdc=1&_rdr"
+      }
+    ]
+  },
+  "interactionChecks": [
+    "Homepage contact anchor and shared footer",
+    "375px mobile menu open, link navigation and close",
+    "TechTrend original screen preview, next and Escape",
+    "Figma preview opt-in and close",
+    "Photography search, newest-first filtered sequence, next, zoom, Escape and reset"
+  ],
+  "preserved": [
+    "27 original portfolio records",
+    "28 photography stories and publication ordering",
+    "28 original TechTrend screens",
+    "9 original POS screenshots",
+    "Original photo and logo bytes",
+    "Existing Three.js camera and animations"
+  ],
+  "limits": [
+    "WebGL2 unavailable in QA browser; real GPU rendering and physical-device frame rates remain unverified",
+    "Firefox and WebKit unavailable",
+    "Figma returned 403, LinkedIn returned 999, some external destinations require login",
+    "YouTube playback not certified by HTTP checks",
+    "Three.js retains a deferred chunk above 500 kB; no new library or dependency upgrade"
+  ],
+  "github": {
+    "repository": "rakindufernando/rakindufernandoupdatedwebpage",
+    "observedMain": "36d48ccc6d941652839700ccc02a7f81d55fe7f2",
+    "modified": false
+  }
+}

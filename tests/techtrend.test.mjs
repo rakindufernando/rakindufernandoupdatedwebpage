@@ -52,7 +52,9 @@ test('TechTrend renders all 28 original screens and the full case study before J
     }
   }
   assert.ok(semantic.includes(`src="${content.videoEmbed}"`));
-  assert.ok(semantic.includes(`src="${content.figmaEmbed}"`));
+  assert.ok(!semantic.includes(`src="${content.figmaEmbed}"`), "Figma loads only when requested");
+  assert.ok(text.includes("Load interactive Figma preview"));
+  assert.ok(semantic.includes('aria-label="Original TechTrend design preview"'));
   assert.ok(semantic.includes('href="https://www.youtube.com/watch?v=mfne3iy8b4Q"'));
   assert.ok(semantic.includes('href="https://www.figma.com/design/qOxPxrN0djjVSwvBCW0I1j/Protltypes-Of-TechTrend-70793?node-id=0-1"'));
   for (const iframe of semantic.match(/<iframe\b[^>]*>/g) ?? []) {

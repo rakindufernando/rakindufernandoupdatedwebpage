@@ -1,0 +1,829 @@
+{
+  "checkedAt": "2026-10-22",
+  "dateTimezone": "UTC",
+  "method": "Original Facebook share URL resolves to og:url. Public Facebook post embed header abbr[data-utime] must link to that same post ID. Nested photo dates and dateModified are not used. Original webpage dates retained separately.",
+  "collections": [
+    {
+      "id": "raki-photo-28",
+      "title": "Ramo's 26th",
+      "originalUrl": "https://www.facebook.com/share/p/1F7EiK29RG/",
+      "originalRecordedDate": "2025-08-08",
+      "canonicalPostUrl": "https://www.facebook.com/RakinduFernandoPhotography/posts/26-looks-for-a-special-26th-birthday-with-unique-personality-in-every-frameall-i/1361943235940735/",
+      "publication": {
+        "status": "verified",
+        "date": "2025-08-08",
+        "timestamp": "2025-08-08T07:23:48Z",
+        "timezone": "UTC",
+        "source": "Facebook public post embed header",
+        "evidenceUrl": "https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2FRakinduFernandoPhotography%2Fposts%2F1361943235940735%2F&show_text=true&width=500",
+        "retrievedAt": "2026-10-22",
+        "unixTimestamp": 1754637828,
+        "headerPermalink": "/RakinduFernandoPhotography/posts/1361943235940735?ref=embed_post",
+        "visibleTooltip": "Friday 8 August 2025 at 00:23",
+        "responseSha256": "2b11f2d0207714b1a7031ba28c4c016e8e4bfb6a0d33ef9da984a6de7ec91130",
+        "httpStatus": "200"
+      },
+      "allTimestampCandidates": [
+        {
+          "unix": "1754637828",
+          "visibleTooltip": "Friday 8 August 2025 at 00:23",
+          "permalink": "/RakinduFernandoPhotography/posts/1361943235940735?ref=embed_post"
+        }
+      ],
+      "finalPosition": 1
+    },
+    {
+      "id": "raki-photo-27",
+      "title": "Oshani's 21st",
+      "originalUrl": "https://www.facebook.com/share/p/1Gb9KXcDtJ/",
+      "originalRecordedDate": "2025-07-03",
+      "canonicalPostUrl": "https://www.facebook.com/RakinduFernandoPhotography/posts/oshanis-21stall-images-appearing-in-rakindu-fernando-photography-are-exclusive-p/1330450195756706/",
+      "publication": {
+        "status": "verified",
+        "date": "2025-07-03",
+        "timestamp": "2025-07-03T16:52:16Z",
+        "timezone": "UTC",
+        "source": "Facebook public post embed header",
+        "evidenceUrl": "https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2FRakinduFernandoPhotography%2Fposts%2F1330450195756706%2F&show_text=true&width=500",
+        "retrievedAt": "2026-10-22",
+        "unixTimestamp": 1751561536,
+        "headerPermalink": "/RakinduFernandoPhotography/posts/1330450195756706?ref=embed_post",
+        "visibleTooltip": "Thursday 3 July 2025 at 09:52",
+        "responseSha256": "8ca76f8e31933b53fefcb825a21076ef381fea631e481a36a18c2028ff593863",
+        "httpStatus": "200"
+      },
+      "allTimestampCandidates": [
+        {
+          "unix": "1751561536",
+          "visibleTooltip": "Thursday 3 July 2025 at 09:52",
+          "permalink": "/RakinduFernandoPhotography/posts/1330450195756706?ref=embed_post"
+        }
+      ],
+      "finalPosition": 2
+    },
+    {
+      "id": "raki-photo-12",
+      "title": "Golden Wedding Anniversary of Reeta & Barinton",
+      "originalUrl": "https://web.facebook.com/share/p/1ZpH4fgNsw/",
+      "originalRecordedDate": "2024-11-18",
+      "canonicalPostUrl": "https://www.facebook.com/RakinduFernandoPhotography/posts/golden-wedding-anniversary-of-reeta-barintonall-images-appearing-in-rakindu-fern/1129537029181358/",
+      "publication": {
+        "status": "verified",
+        "date": "2024-11-18",
+        "timestamp": "2024-11-18T14:32:15Z",
+        "timezone": "UTC",
+        "source": "Facebook public post embed header",
+        "evidenceUrl": "https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2FRakinduFernandoPhotography%2Fposts%2F1129537029181358%2F&show_text=true&width=500",
+        "retrievedAt": "2026-10-22",
+        "unixTimestamp": 1731940335,
+        "headerPermalink": "/RakinduFernandoPhotography/posts/1129537029181358?ref=embed_post",
+        "visibleTooltip": "Monday 18 November 2024 at 06:32",
+        "responseSha256": "413df985971f9123372a935afe7ebc2177a165a7e4d8f0b82e52e2d82b6e208c",
+        "httpStatus": "200"
+      },
+      "allTimestampCandidates": [
+        {
+          "unix": "1731940335",
+          "visibleTooltip": "Monday 18 November 2024 at 06:32",
+          "permalink": "/RakinduFernandoPhotography/posts/1129537029181358?ref=embed_post"
+        }
+      ],
+      "finalPosition": 3
+    },
+    {
+      "id": "raki-photo-13",
+      "title": "Trip to Ella & Nuwara Eliya",
+      "originalUrl": "https://web.facebook.com/share/p/1YUwYprarm/",
+      "originalRecordedDate": "2024-09-27",
+      "canonicalPostUrl": "https://www.facebook.com/RakinduFernandoPhotography/posts/trip-to-ella-nuwara-eliya-16-18092024all-images-appearing-in-rakindu-fernando-ph/1083743580427370/",
+      "publication": {
+        "status": "verified",
+        "date": "2024-09-27",
+        "timestamp": "2024-09-27T13:17:08Z",
+        "timezone": "UTC",
+        "source": "Facebook public post embed header",
+        "evidenceUrl": "https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2FRakinduFernandoPhotography%2Fposts%2F1083743580427370%2F&show_text=true&width=500",
+        "retrievedAt": "2026-10-22",
+        "unixTimestamp": 1727443028,
+        "headerPermalink": "/RakinduFernandoPhotography/posts/1083743580427370?ref=embed_post",
+        "visibleTooltip": "Friday 27 September 2024 at 06:17",
+        "responseSha256": "b0c5e134110ebaa84b47047b94156575aee0b89dcca3644741f376a44a473305",
+        "httpStatus": "200"
+      },
+      "allTimestampCandidates": [
+        {
+          "unix": "1727443028",
+          "visibleTooltip": "Friday 27 September 2024 at 06:17",
+          "permalink": "/RakinduFernandoPhotography/posts/1083743580427370?ref=embed_post"
+        }
+      ],
+      "finalPosition": 4
+    },
+    {
+      "id": "raki-photo-14",
+      "title": "Dila's 21",
+      "originalUrl": "https://web.facebook.com/share/p/1Ygo8y42uw/",
+      "originalRecordedDate": "2024-09-02",
+      "canonicalPostUrl": "https://www.facebook.com/RakinduFernandoPhotography/posts/dilakshas-21st-all-images-appearing-in-rakindu-fernando-photography-are-exclusiv/1061768292624899/",
+      "publication": {
+        "status": "verified",
+        "date": "2024-09-01",
+        "timestamp": "2024-09-01T18:30:36Z",
+        "timezone": "UTC",
+        "source": "Facebook public post embed header",
+        "evidenceUrl": "https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2FRakinduFernandoPhotography%2Fposts%2F1061768292624899%2F&show_text=true&width=500",
+        "retrievedAt": "2026-10-22",
+        "unixTimestamp": 1725215436,
+        "headerPermalink": "/RakinduFernandoPhotography/posts/1061768292624899?ref=embed_post",
+        "visibleTooltip": "Sunday 1 September 2024 at 11:30",
+        "responseSha256": "ed00434fad0833317dbc912b3f08e4ff475c28a8a467b3a8225349137252ec7c",
+        "httpStatus": "200"
+      },
+      "allTimestampCandidates": [
+        {
+          "unix": "1725215436",
+          "visibleTooltip": "Sunday 1 September 2024 at 11:30",
+          "permalink": "/RakinduFernandoPhotography/posts/1061768292624899?ref=embed_post"
+        }
+      ],
+      "finalPosition": 5
+    },
+    {
+      "id": "raki-photo-01",
+      "title": "Ramona's 25th Birthday",
+      "originalUrl": "https://web.facebook.com/share/p/1ArbMBdEZn/",
+      "originalRecordedDate": "2024-08-14",
+      "canonicalPostUrl": "https://www.facebook.com/RakinduFernandoPhotography/posts/ramonas-25th-birthday-all-images-appearing-in-rakindu-fernando-photography-are-e/1047105057424556/",
+      "publication": {
+        "status": "verified",
+        "date": "2024-08-14",
+        "timestamp": "2024-08-14T15:16:34Z",
+        "timezone": "UTC",
+        "source": "Facebook public post embed header",
+        "evidenceUrl": "https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2FRakinduFernandoPhotography%2Fposts%2F1047105057424556%2F&show_text=true&width=500",
+        "retrievedAt": "2026-10-22",
+        "unixTimestamp": 1723648594,
+        "headerPermalink": "/RakinduFernandoPhotography/posts/1047105057424556?ref=embed_post",
+        "visibleTooltip": "Wednesday 14 August 2024 at 08:16",
+        "responseSha256": "20416c16f6fdd1d5ab9b8704f8b57764164273d7a0f7a3591e96fe1245ec8ad4",
+        "httpStatus": "200"
+      },
+      "allTimestampCandidates": [
+        {
+          "unix": "1723648594",
+          "visibleTooltip": "Wednesday 14 August 2024 at 08:16",
+          "permalink": "/RakinduFernandoPhotography/posts/1047105057424556?ref=embed_post"
+        }
+      ],
+      "finalPosition": 6
+    },
+    {
+      "id": "raki-photo-15",
+      "title": "Dumindu's 21",
+      "originalUrl": "https://web.facebook.com/share/p/1C2CUNmcW6/",
+      "originalRecordedDate": "2024-07-27",
+      "canonicalPostUrl": "https://www.facebook.com/RakinduFernandoPhotography/posts/dumindus-21all-images-appearing-in-rakindu-fernando-photography-are-exclusive-pr/1033384678796594/",
+      "publication": {
+        "status": "verified",
+        "date": "2024-07-27",
+        "timestamp": "2024-07-27T15:38:07Z",
+        "timezone": "UTC",
+        "source": "Facebook public post embed header",
+        "evidenceUrl": "https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2FRakinduFernandoPhotography%2Fposts%2F1033384678796594%2F&show_text=true&width=500",
+        "retrievedAt": "2026-10-22",
+        "unixTimestamp": 1722094687,
+        "headerPermalink": "/RakinduFernandoPhotography/posts/1033384678796594?ref=embed_post",
+        "visibleTooltip": "Saturday 27 July 2024 at 08:38",
+        "responseSha256": "1f82cb5ab947a9de7bfa31ade31bbfcc84c69d623aff9ef911831bdbd77114ca",
+        "httpStatus": "200"
+      },
+      "allTimestampCandidates": [
+        {
+          "unix": "1722094687",
+          "visibleTooltip": "Saturday 27 July 2024 at 08:38",
+          "permalink": "/RakinduFernandoPhotography/posts/1033384678796594?ref=embed_post"
+        }
+      ],
+      "finalPosition": 7
+    },
+    {
+      "id": "raki-photo-16",
+      "title": "Nishel's 12",
+      "originalUrl": "https://web.facebook.com/share/p/1Tia76xj9d/",
+      "originalRecordedDate": "2024-07-08",
+      "canonicalPostUrl": "https://www.facebook.com/RakinduFernandoPhotography/posts/all-images-appearing-in-rakindu-fernando-photography-are-exclusive-property-of-r/1018423046959424/",
+      "publication": {
+        "status": "verified",
+        "date": "2024-07-07",
+        "timestamp": "2024-07-07T18:49:15Z",
+        "timezone": "UTC",
+        "source": "Facebook public post embed header",
+        "evidenceUrl": "https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2FRakinduFernandoPhotography%2Fposts%2F1018423046959424%2F&show_text=true&width=500",
+        "retrievedAt": "2026-10-22",
+        "unixTimestamp": 1720378155,
+        "headerPermalink": "/RakinduFernandoPhotography/posts/1018423046959424?ref=embed_post",
+        "visibleTooltip": "Sunday 7 July 2024 at 11:49",
+        "responseSha256": "713781c749773cf7c708348edde9b4c711209b4a5d554ae5aeb03e3bc5d4b48e",
+        "httpStatus": "200"
+      },
+      "allTimestampCandidates": [
+        {
+          "unix": "1720378155",
+          "visibleTooltip": "Sunday 7 July 2024 at 11:49",
+          "permalink": "/RakinduFernandoPhotography/posts/1018423046959424?ref=embed_post"
+        }
+      ],
+      "finalPosition": 8
+    },
+    {
+      "id": "raki-photo-17",
+      "title": "Ashanthi's Birthday",
+      "originalUrl": "https://web.facebook.com/share/p/15f5GXmg9U/",
+      "originalRecordedDate": "2024-06-16",
+      "canonicalPostUrl": "https://www.facebook.com/RakinduFernandoPhotography/posts/all-images-appearing-in-rakindu-fernando-photography-are-exclusive-property-of-r/1002136281921434/",
+      "publication": {
+        "status": "verified",
+        "date": "2024-06-16",
+        "timestamp": "2024-06-16T17:08:42Z",
+        "timezone": "UTC",
+        "source": "Facebook public post embed header",
+        "evidenceUrl": "https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2FRakinduFernandoPhotography%2Fposts%2F1002136281921434%2F&show_text=true&width=500",
+        "retrievedAt": "2026-10-22",
+        "unixTimestamp": 1718557722,
+        "headerPermalink": "/RakinduFernandoPhotography/posts/1002136281921434?ref=embed_post",
+        "visibleTooltip": "Sunday 16 June 2024 at 10:08",
+        "responseSha256": "7900b9c68fa4daea7b3a53c06aa085d4970b4e78d2045d47f0339e3f12ce238e",
+        "httpStatus": "200"
+      },
+      "allTimestampCandidates": [
+        {
+          "unix": "1718557722",
+          "visibleTooltip": "Sunday 16 June 2024 at 10:08",
+          "permalink": "/RakinduFernandoPhotography/posts/1002136281921434?ref=embed_post"
+        }
+      ],
+      "finalPosition": 9
+    },
+    {
+      "id": "raki-photo-18",
+      "title": "HNB වෙසක් කලාපය 2024",
+      "originalUrl": "https://web.facebook.com/share/p/1BLDsHE16v/",
+      "originalRecordedDate": "2024-05-24",
+      "canonicalPostUrl": "https://www.facebook.com/RakinduFernandoPhotography/posts/hnb-%E0%B7%80%E0%B7%99%E0%B7%83%E0%B6%9A%E0%B7%8A-%E0%B6%9A%E0%B6%BD%E0%B7%8F%E0%B6%B4%E0%B6%BA-2024-all-images-appearing-in-rakindu-fernando-photography-are-ex/984757356992660/",
+      "publication": {
+        "status": "verified",
+        "date": "2024-05-24",
+        "timestamp": "2024-05-24T07:52:12Z",
+        "timezone": "UTC",
+        "source": "Facebook public post embed header",
+        "evidenceUrl": "https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2FRakinduFernandoPhotography%2Fposts%2F984757356992660%2F&show_text=true&width=500",
+        "retrievedAt": "2026-10-22",
+        "unixTimestamp": 1716537132,
+        "headerPermalink": "/RakinduFernandoPhotography/posts/984757356992660?ref=embed_post",
+        "visibleTooltip": "Friday 24 May 2024 at 00:52",
+        "responseSha256": "f8a168023fadb349a51132d6734a414a9255eb478a7015b97fc1a49d26588b58",
+        "httpStatus": "200"
+      },
+      "allTimestampCandidates": [
+        {
+          "unix": "1716537132",
+          "visibleTooltip": "Friday 24 May 2024 at 00:52",
+          "permalink": "/RakinduFernandoPhotography/posts/984757356992660?ref=embed_post"
+        }
+      ],
+      "finalPosition": 10
+    },
+    {
+      "id": "raki-photo-19",
+      "title": "Dilshi's 21",
+      "originalUrl": "https://www.facebook.com/share/p/1Crfd3y9it/?mibextid=wwXIfr",
+      "originalRecordedDate": "2024-05-09",
+      "canonicalPostUrl": "https://www.facebook.com/RakinduFernandoPhotography/posts/dilshis-21all-images-appearing-in-rakindu-fernando-photography-are-exclusive-pro/972881864846876/",
+      "publication": {
+        "status": "verified",
+        "date": "2024-05-09",
+        "timestamp": "2024-05-09T16:44:13Z",
+        "timezone": "UTC",
+        "source": "Facebook public post embed header",
+        "evidenceUrl": "https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2FRakinduFernandoPhotography%2Fposts%2F972881864846876%2F&show_text=true&width=500",
+        "retrievedAt": "2026-10-22",
+        "unixTimestamp": 1715273053,
+        "headerPermalink": "/RakinduFernandoPhotography/posts/972881864846876?ref=embed_post",
+        "visibleTooltip": "Thursday 9 May 2024 at 09:44",
+        "responseSha256": "18bbcf6d440dc1456389fd575312b01d908b9a9e120e65558826f6c8ffb5b612",
+        "httpStatus": "200"
+      },
+      "allTimestampCandidates": [
+        {
+          "unix": "1715273053",
+          "visibleTooltip": "Thursday 9 May 2024 at 09:44",
+          "permalink": "/RakinduFernandoPhotography/posts/972881864846876?ref=embed_post"
+        }
+      ],
+      "finalPosition": 11
+    },
+    {
+      "id": "raki-photo-20",
+      "title": "Sinhala and Tamil New Year Family Party 2024",
+      "originalUrl": "https://web.facebook.com/share/p/16ZFG1CrpH/",
+      "originalRecordedDate": "2024-04-15",
+      "canonicalPostUrl": "https://www.facebook.com/RakinduFernandoPhotography/posts/all-images-appearing-in-rakindu-fernando-photography-are-exclusive-property-of-r/954018193399910/",
+      "publication": {
+        "status": "verified",
+        "date": "2024-04-15",
+        "timestamp": "2024-04-15T16:53:50Z",
+        "timezone": "UTC",
+        "source": "Facebook public post embed header",
+        "evidenceUrl": "https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2FRakinduFernandoPhotography%2Fposts%2F954018193399910%2F&show_text=true&width=500",
+        "retrievedAt": "2026-10-22",
+        "unixTimestamp": 1713200030,
+        "headerPermalink": "/RakinduFernandoPhotography/posts/954018193399910?ref=embed_post",
+        "visibleTooltip": "Monday 15 April 2024 at 09:53",
+        "responseSha256": "aa43536027501c6fee4ae286142e04b6353237e5ce37ddb1db27456811e1cfe9",
+        "httpStatus": "200"
+      },
+      "allTimestampCandidates": [
+        {
+          "unix": "1713200030",
+          "visibleTooltip": "Monday 15 April 2024 at 09:53",
+          "permalink": "/RakinduFernandoPhotography/posts/954018193399910?ref=embed_post"
+        }
+      ],
+      "finalPosition": 12
+    },
+    {
+      "id": "raki-photo-21",
+      "title": "Hashen's 21",
+      "originalUrl": "https://web.facebook.com/share/p/1EYwrdwxJP/",
+      "originalRecordedDate": "2024-03-12",
+      "canonicalPostUrl": "https://www.facebook.com/RakinduFernandoPhotography/posts/hashens-21all-images-appearing-in-rakindu-fernando-photography-are-exclusive-pro/928724265929303/",
+      "publication": {
+        "status": "verified",
+        "date": "2024-03-12",
+        "timestamp": "2024-03-12T18:00:43Z",
+        "timezone": "UTC",
+        "source": "Facebook public post embed header",
+        "evidenceUrl": "https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2FRakinduFernandoPhotography%2Fposts%2F928724265929303%2F&show_text=true&width=500",
+        "retrievedAt": "2026-10-22",
+        "unixTimestamp": 1710266443,
+        "headerPermalink": "/RakinduFernandoPhotography/posts/928724265929303?ref=embed_post",
+        "visibleTooltip": "Tuesday 12 March 2024 at 11:00",
+        "responseSha256": "b6079ddd196fac6a5bfbfdd2e4e835debe65ca63e1fdf04fb6a38222fb1eaf33",
+        "httpStatus": "200"
+      },
+      "allTimestampCandidates": [
+        {
+          "unix": "1710266443",
+          "visibleTooltip": "Tuesday 12 March 2024 at 11:00",
+          "permalink": "/RakinduFernandoPhotography/posts/928724265929303?ref=embed_post"
+        }
+      ],
+      "finalPosition": 13
+    },
+    {
+      "id": "raki-photo-22",
+      "title": "CHRISTMAS PARTY 2023",
+      "originalUrl": "https://web.facebook.com/RakinduFernandoPhotography/posts/pfbid0LdduTBSXsQMYJQHNe8nvwFQ5omm7tpEsoE7dvar5oTmH44ppZfUgkqRmUK66ZRwQl",
+      "originalRecordedDate": "2023-12-28",
+      "canonicalPostUrl": "https://www.facebook.com/RakinduFernandoPhotography/posts/all-images-appearing-in-rakindu-fernando-photography-are-exclusive-property-of-r/872347761566954/",
+      "publication": {
+        "status": "verified",
+        "date": "2023-12-28",
+        "timestamp": "2023-12-28T15:06:31Z",
+        "timezone": "UTC",
+        "source": "Facebook public post embed header",
+        "evidenceUrl": "https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2FRakinduFernandoPhotography%2Fposts%2F872347761566954%2F&show_text=true&width=500",
+        "retrievedAt": "2026-10-22",
+        "unixTimestamp": 1703775991,
+        "headerPermalink": "/RakinduFernandoPhotography/posts/872347761566954?ref=embed_post",
+        "visibleTooltip": "Thursday 28 December 2023 at 07:06",
+        "responseSha256": "1aae5a68070c17c692c60d943806d83105516efe831e65fd7792ae69c7eeefb6",
+        "httpStatus": "200"
+      },
+      "allTimestampCandidates": [
+        {
+          "unix": "1703775991",
+          "visibleTooltip": "Thursday 28 December 2023 at 07:06",
+          "permalink": "/RakinduFernandoPhotography/posts/872347761566954?ref=embed_post"
+        }
+      ],
+      "finalPosition": 14
+    },
+    {
+      "id": "raki-photo-23",
+      "title": "LECO Head Office Dayouting 2023",
+      "originalUrl": "https://web.facebook.com/RakinduFernandoPhotography/posts/pfbid0HXDrVcFx3QdYuE1hwcpRSTaBAs4hyfR2nWh8T6czrMDceRuH7CjPKuZABNbSBx2Ml",
+      "originalRecordedDate": "2023-11-01",
+      "canonicalPostUrl": "https://www.facebook.com/RakinduFernandoPhotography/posts/830436359091428/",
+      "publication": {
+        "status": "verified",
+        "date": "2023-11-01",
+        "timestamp": "2023-11-01T17:56:15Z",
+        "timezone": "UTC",
+        "source": "Facebook public post embed header",
+        "evidenceUrl": "https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2FRakinduFernandoPhotography%2Fposts%2F830436359091428%2F&show_text=true&width=500",
+        "retrievedAt": "2026-10-22",
+        "unixTimestamp": 1698861375,
+        "headerPermalink": "/RakinduFernandoPhotography/posts/830436359091428?ref=embed_post",
+        "visibleTooltip": "Wednesday 1 November 2023 at 10:56",
+        "responseSha256": "a0fadd971dc57f31dacbdba9e905a957c7f9e2ac4e1ed934389db1558024c140",
+        "httpStatus": "200"
+      },
+      "allTimestampCandidates": [
+        {
+          "unix": "1698861375",
+          "visibleTooltip": "Wednesday 1 November 2023 at 10:56",
+          "permalink": "/RakinduFernandoPhotography/posts/830436359091428?ref=embed_post"
+        }
+      ],
+      "finalPosition": 15
+    },
+    {
+      "id": "raki-photo-24",
+      "title": "Ramona's 24th Birthday",
+      "originalUrl": "https://web.facebook.com/share/p/15SRDwE9LG/",
+      "originalRecordedDate": "2023-08-06",
+      "canonicalPostUrl": "https://www.facebook.com/RakinduFernandoPhotography/posts/ramonas-24th-birthday-all-images-appearing-in-rakindu-fernando-photography-are-e/765446225590442/",
+      "publication": {
+        "status": "verified",
+        "date": "2023-08-05",
+        "timestamp": "2023-08-05T18:30:04Z",
+        "timezone": "UTC",
+        "source": "Facebook public post embed header",
+        "evidenceUrl": "https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2FRakinduFernandoPhotography%2Fposts%2F765446225590442%2F&show_text=true&width=500",
+        "retrievedAt": "2026-10-22",
+        "unixTimestamp": 1691260204,
+        "headerPermalink": "/RakinduFernandoPhotography/posts/765446225590442?ref=embed_post",
+        "visibleTooltip": "Saturday 5 August 2023 at 11:30",
+        "responseSha256": "c54a1b57b72170e19473af0ec78346098547ca75071136da7c20258dfb291e60",
+        "httpStatus": "200"
+      },
+      "allTimestampCandidates": [
+        {
+          "unix": "1691260204",
+          "visibleTooltip": "Saturday 5 August 2023 at 11:30",
+          "permalink": "/RakinduFernandoPhotography/posts/765446225590442?ref=embed_post"
+        }
+      ],
+      "finalPosition": 16
+    },
+    {
+      "id": "raki-photo-25",
+      "title": "Dileepa and Tharindu's Wedding",
+      "originalUrl": "https://web.facebook.com/share/p/1ARRaEHtAB/",
+      "originalRecordedDate": "2023-08-04",
+      "canonicalPostUrl": "https://www.facebook.com/RakinduFernandoPhotography/posts/rakistudiosall-images-appearing-in-rakindu-fernando-photography-are-exclusive-pr/764673125667752/",
+      "publication": {
+        "status": "verified",
+        "date": "2023-08-04",
+        "timestamp": "2023-08-04T16:07:35Z",
+        "timezone": "UTC",
+        "source": "Facebook public post embed header",
+        "evidenceUrl": "https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2FRakinduFernandoPhotography%2Fposts%2F764673125667752%2F&show_text=true&width=500",
+        "retrievedAt": "2026-10-22",
+        "unixTimestamp": 1691165255,
+        "headerPermalink": "/RakinduFernandoPhotography/posts/764673125667752?ref=embed_post",
+        "visibleTooltip": "Friday 4 August 2023 at 09:07",
+        "responseSha256": "3720d5dd03c0b7a77e3f7c3547104e2404cd07631e6e029a3733b98a41705cdd",
+        "httpStatus": "200"
+      },
+      "allTimestampCandidates": [
+        {
+          "unix": "1691165255",
+          "visibleTooltip": "Friday 4 August 2023 at 09:07",
+          "permalink": "/RakinduFernandoPhotography/posts/764673125667752?ref=embed_post"
+        }
+      ],
+      "finalPosition": 17
+    },
+    {
+      "id": "raki-photo-02",
+      "title": "Family day out at Seethawaka Miracle Nature Resort",
+      "originalUrl": "https://web.facebook.com/share/p/1JTETyMbp3/",
+      "originalRecordedDate": "2023-06-27",
+      "canonicalPostUrl": "https://www.facebook.com/RakinduFernandoPhotography/posts/family-day-out-at-seethawaka-miracle-nature-resort-rakistudios-seethawaka-miracl/736763368458728/",
+      "publication": {
+        "status": "verified",
+        "date": "2023-06-27",
+        "timestamp": "2023-06-27T13:35:01Z",
+        "timezone": "UTC",
+        "source": "Facebook public post embed header",
+        "evidenceUrl": "https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2FRakinduFernandoPhotography%2Fposts%2F736763368458728%2F&show_text=true&width=500",
+        "retrievedAt": "2026-10-22",
+        "unixTimestamp": 1687872901,
+        "headerPermalink": "/RakinduFernandoPhotography/posts/736763368458728?ref=embed_post",
+        "visibleTooltip": "Tuesday 27 June 2023 at 06:35",
+        "responseSha256": "e866ebd7e201f1d62c57cc7122002a044e16ff2b1a60a1d6a7e9fbe5605e28f6",
+        "httpStatus": "200"
+      },
+      "allTimestampCandidates": [
+        {
+          "unix": "1687872901",
+          "visibleTooltip": "Tuesday 27 June 2023 at 06:35",
+          "permalink": "/RakinduFernandoPhotography/posts/736763368458728?ref=embed_post"
+        }
+      ],
+      "finalPosition": 18
+    },
+    {
+      "id": "raki-photo-03",
+      "title": "Weerahannadige Family Gathering For Christmas",
+      "originalUrl": "https://web.facebook.com/share/p/1FLb5XJk6A/",
+      "originalRecordedDate": "2022-12-30",
+      "canonicalPostUrl": "https://www.facebook.com/RakinduFernandoPhotography/posts/weerahannadige-family-gathering-for-christmas-all-images-appearing-in-rakindu-fe/594611836007216/",
+      "publication": {
+        "status": "verified",
+        "date": "2022-12-30",
+        "timestamp": "2022-12-30T17:12:40Z",
+        "timezone": "UTC",
+        "source": "Facebook public post embed header",
+        "evidenceUrl": "https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2FRakinduFernandoPhotography%2Fposts%2F594611836007216%2F&show_text=true&width=500",
+        "retrievedAt": "2026-10-22",
+        "unixTimestamp": 1672420360,
+        "headerPermalink": "/RakinduFernandoPhotography/posts/594611836007216?ref=embed_post",
+        "visibleTooltip": "Friday 30 December 2022 at 09:12",
+        "responseSha256": "1f34f1d95ca1a5c57dec05a0528ed0f4dbc5bdcc04f7c2df32e65368ea633980",
+        "httpStatus": "200"
+      },
+      "allTimestampCandidates": [
+        {
+          "unix": "1672420360",
+          "visibleTooltip": "Friday 30 December 2022 at 09:12",
+          "permalink": "/RakinduFernandoPhotography/posts/594611836007216?ref=embed_post"
+        }
+      ],
+      "finalPosition": 19
+    },
+    {
+      "id": "raki-photo-26",
+      "title": "අභිසෙස් අභිමන් 2022 මොරටුව සාහිත්‍යය මහෝත්සවය",
+      "originalUrl": "https://web.facebook.com/share/p/1L7QRj24WB/",
+      "originalRecordedDate": "2022-11-18",
+      "canonicalPostUrl": "https://www.facebook.com/RakinduFernandoPhotography/posts/555048936630173/",
+      "publication": {
+        "status": "verified",
+        "date": "2022-11-18",
+        "timestamp": "2022-11-18T18:08:15Z",
+        "timezone": "UTC",
+        "source": "Facebook public post embed header",
+        "evidenceUrl": "https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2FRakinduFernandoPhotography%2Fposts%2F555048936630173%2F&show_text=true&width=500",
+        "retrievedAt": "2026-10-22",
+        "unixTimestamp": 1668794895,
+        "headerPermalink": "/RakinduFernandoPhotography/posts/555048936630173?ref=embed_post",
+        "visibleTooltip": "Friday 18 November 2022 at 10:08",
+        "responseSha256": "ea031e02e64e14402563d5d5b45e73a446e56414278a11786113cfde1a7108a3",
+        "httpStatus": "200"
+      },
+      "allTimestampCandidates": [
+        {
+          "unix": "1668794895",
+          "visibleTooltip": "Friday 18 November 2022 at 10:08",
+          "permalink": "/RakinduFernandoPhotography/posts/555048936630173?ref=embed_post"
+        },
+        {
+          "unix": "1668791066",
+          "visibleTooltip": "Friday 18 November 2022 at 09:04",
+          "permalink": "/permalink.php?story_fbid=103922102547046&id=100087877681553&ref=embed_post"
+        }
+      ],
+      "finalPosition": 20
+    },
+    {
+      "id": "raki-photo-11",
+      "title": "Princess Of Wales' College  1990 O/L & 1993 A/L Batch Purplicious Batch Party",
+      "originalUrl": "https://web.facebook.com/share/p/1BZaHS3KXZ/",
+      "originalRecordedDate": "2022-02-20",
+      "canonicalPostUrl": "https://www.facebook.com/RakinduFernandoPhotography/posts/princess-of-wales-college-1990-ol-1993-al-batch-purplicious-batch-party-the-gran/343118647718185/",
+      "publication": {
+        "status": "verified",
+        "date": "2022-02-20",
+        "timestamp": "2022-02-20T14:45:12Z",
+        "timezone": "UTC",
+        "source": "Facebook public post embed header",
+        "evidenceUrl": "https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2FRakinduFernandoPhotography%2Fposts%2F343118647718185%2F&show_text=true&width=500",
+        "retrievedAt": "2026-10-22",
+        "unixTimestamp": 1645368312,
+        "headerPermalink": "/RakinduFernandoPhotography/posts/343118647718185?ref=embed_post",
+        "visibleTooltip": "Sunday 20 February 2022 at 06:45",
+        "responseSha256": "6acb538e40020b10b086e8360afba0c2ae9ee1fd11d60ef0855fafdaf536d514",
+        "httpStatus": "200"
+      },
+      "allTimestampCandidates": [
+        {
+          "unix": "1645368312",
+          "visibleTooltip": "Sunday 20 February 2022 at 06:45",
+          "permalink": "/RakinduFernandoPhotography/posts/343118647718185?ref=embed_post"
+        }
+      ],
+      "finalPosition": 21
+    },
+    {
+      "id": "raki-photo-10",
+      "title": "FIRST HOLY COMMUNION at St. Sebastian's College, Moratuwa",
+      "originalUrl": "https://web.facebook.com/share/p/1PdxYU9yvi/",
+      "originalRecordedDate": "2021-11-26",
+      "canonicalPostUrl": "https://www.facebook.com/RakinduFernandoPhotography/posts/first-holy-communion-20th-of-november-2021-1st-mass-students-who-received-the-bo/293040939392623/",
+      "publication": {
+        "status": "verified",
+        "date": "2021-11-26",
+        "timestamp": "2021-11-26T14:21:53Z",
+        "timezone": "UTC",
+        "source": "Facebook public post embed header",
+        "evidenceUrl": "https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2FRakinduFernandoPhotography%2Fposts%2F293040939392623%2F&show_text=true&width=500",
+        "retrievedAt": "2026-10-22",
+        "unixTimestamp": 1637936513,
+        "headerPermalink": "/RakinduFernandoPhotography/posts/293040939392623?ref=embed_post",
+        "visibleTooltip": "Friday 26 November 2021 at 06:21",
+        "responseSha256": "48c78f3e713438fd05dcab612a1e728f7de4d060afcbb28c46be25ac79ed1c94",
+        "httpStatus": "200"
+      },
+      "allTimestampCandidates": [
+        {
+          "unix": "1637936513",
+          "visibleTooltip": "Friday 26 November 2021 at 06:21",
+          "permalink": "/RakinduFernandoPhotography/posts/293040939392623?ref=embed_post"
+        }
+      ],
+      "finalPosition": 22
+    },
+    {
+      "id": "raki-photo-09",
+      "title": "Liyan's 3rd Birthday",
+      "originalUrl": "https://web.facebook.com/share/p/1AYMJcub7W/",
+      "originalRecordedDate": "2021-09-21",
+      "canonicalPostUrl": "https://www.facebook.com/RakinduFernandoPhotography/posts/liyans-3rd-birthday20092021all-the-images-are-appearing-in-this-site-are-the-pro/252140540149330/",
+      "publication": {
+        "status": "verified",
+        "date": "2021-09-21",
+        "timestamp": "2021-09-21T14:38:10Z",
+        "timezone": "UTC",
+        "source": "Facebook public post embed header",
+        "evidenceUrl": "https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2FRakinduFernandoPhotography%2Fposts%2F252140540149330%2F&show_text=true&width=500",
+        "retrievedAt": "2026-10-22",
+        "unixTimestamp": 1632235090,
+        "headerPermalink": "/RakinduFernandoPhotography/posts/252140540149330?ref=embed_post",
+        "visibleTooltip": "Tuesday 21 September 2021 at 07:38",
+        "responseSha256": "76c4b70906a4bbc913a4079c7a6460bccc1bb4a860aa2548b01cf90b1b841b3e",
+        "httpStatus": "200"
+      },
+      "allTimestampCandidates": [
+        {
+          "unix": "1632235090",
+          "visibleTooltip": "Tuesday 21 September 2021 at 07:38",
+          "permalink": "/RakinduFernandoPhotography/posts/252140540149330?ref=embed_post"
+        }
+      ],
+      "finalPosition": 23
+    },
+    {
+      "id": "raki-photo-08",
+      "title": "Baby Lisara's 1st Birthday",
+      "originalUrl": "https://web.facebook.com/share/p/1678sJFTnb/",
+      "originalRecordedDate": "2021-08-02",
+      "canonicalPostUrl": "https://www.facebook.com/RakinduFernandoPhotography/posts/baby-lisaras-first-birthday-lakmal-fernando-all-the-images-are-appearing-in-this/221399066556811/",
+      "publication": {
+        "status": "verified",
+        "date": "2021-08-02",
+        "timestamp": "2021-08-02T05:27:14Z",
+        "timezone": "UTC",
+        "source": "Facebook public post embed header",
+        "evidenceUrl": "https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2FRakinduFernandoPhotography%2Fposts%2F221399066556811%2F&show_text=true&width=500",
+        "retrievedAt": "2026-10-22",
+        "unixTimestamp": 1627882034,
+        "headerPermalink": "/RakinduFernandoPhotography/posts/221399066556811?ref=embed_post",
+        "visibleTooltip": "Sunday 1 August 2021 at 22:27",
+        "responseSha256": "61775af40b06f7961778fa601f6c4c95b7e86849f45976964198ed2779a8ab96",
+        "httpStatus": "200"
+      },
+      "allTimestampCandidates": [
+        {
+          "unix": "1627882034",
+          "visibleTooltip": "Sunday 1 August 2021 at 22:27",
+          "permalink": "/RakinduFernandoPhotography/posts/221399066556811?ref=embed_post"
+        }
+      ],
+      "finalPosition": 24
+    },
+    {
+      "id": "raki-photo-07",
+      "title": "සෞබාග්‍යා දැක්ම වැඩසටහන",
+      "originalUrl": "https://web.facebook.com/share/p/1aE85REf3k/",
+      "originalRecordedDate": "2021-07-20",
+      "canonicalPostUrl": "https://www.facebook.com/RakinduFernandoPhotography/posts/%E0%B7%83%E0%B7%9E%E0%B6%B6%E0%B7%8F%E0%B6%9C%E0%B7%8A%E0%B6%BA%E0%B7%8F-%E0%B6%AF%E0%B7%90%E0%B6%9A%E0%B7%8A%E0%B6%B8-%E0%B7%80%E0%B7%90%E0%B6%A9%E0%B7%83%E0%B6%A7%E0%B7%84%E0%B6%B1-20210704-%E0%B6%AF%E0%B7%92%E0%B6%B1-%E0%B7%80%E0%B7%92%E0%B6%BD%E0%B7%8A%E0%B6%BD%E0%B7%9D%E0%B6%BB%E0%B7%8F%E0%B7%80%E0%B6%AD%E0%B7%8A%E0%B6%AD-%E0%B7%83%E0%B6%AF%E0%B6%AF%E0%B7%92%E0%B6%BA-%E0%B6%8B%E0%B6%AD%E0%B7%8A%E0%B7%83%E0%B7%80-%E0%B6%B4%E0%B6%BB%E0%B7%92%E0%B7%83%E0%B7%8A%E0%B6%BB%E0%B6%BA%E0%B7%9A%E0%B6%AF%E0%B7%93-covid-%E0%B6%B1%E0%B7%93/213567650673286/",
+      "publication": {
+        "status": "verified",
+        "date": "2021-07-20",
+        "timestamp": "2021-07-20T07:03:18Z",
+        "timezone": "UTC",
+        "source": "Facebook public post embed header",
+        "evidenceUrl": "https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2FRakinduFernandoPhotography%2Fposts%2F213567650673286%2F&show_text=true&width=500",
+        "retrievedAt": "2026-10-22",
+        "unixTimestamp": 1626764598,
+        "headerPermalink": "/RakinduFernandoPhotography/posts/213567650673286?ref=embed_post",
+        "visibleTooltip": "Tuesday 20 July 2021 at 00:03",
+        "responseSha256": "dce3ad2fcbf838e0bc3758ab4b05e4f2d9ad818cbf9cd2ea970148f8afe2b040",
+        "httpStatus": "200"
+      },
+      "allTimestampCandidates": [
+        {
+          "unix": "1626764598",
+          "visibleTooltip": "Tuesday 20 July 2021 at 00:03",
+          "permalink": "/RakinduFernandoPhotography/posts/213567650673286?ref=embed_post"
+        }
+      ],
+      "finalPosition": 25
+    },
+    {
+      "id": "raki-photo-06",
+      "title": "Woman's Day Celebration at Moratuwa Divisional Secretariat",
+      "originalUrl": "https://web.facebook.com/share/p/16LRiD9Bfh/",
+      "originalRecordedDate": "2021-03-10",
+      "canonicalPostUrl": "https://www.facebook.com/RakinduFernandoPhotography/posts/womens-day-at-divisional-secretariat-moratuwa/134832908546761/",
+      "publication": {
+        "status": "verified",
+        "date": "2021-03-10",
+        "timestamp": "2021-03-10T12:19:14Z",
+        "timezone": "UTC",
+        "source": "Facebook public post embed header",
+        "evidenceUrl": "https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2FRakinduFernandoPhotography%2Fposts%2F134832908546761%2F&show_text=true&width=500",
+        "retrievedAt": "2026-10-22",
+        "unixTimestamp": 1615378754,
+        "headerPermalink": "/RakinduFernandoPhotography/posts/134832908546761?ref=embed_post",
+        "visibleTooltip": "Wednesday 10 March 2021 at 04:19",
+        "responseSha256": "70e634ddb682c059f3909bcb41ba0f01c2f7e36bac4046325ddb9addef4cfa44",
+        "httpStatus": "200"
+      },
+      "allTimestampCandidates": [
+        {
+          "unix": "1615378754",
+          "visibleTooltip": "Wednesday 10 March 2021 at 04:19",
+          "permalink": "/RakinduFernandoPhotography/posts/134832908546761?ref=embed_post"
+        },
+        {
+          "unix": "1615373631",
+          "visibleTooltip": "Wednesday 10 March 2021 at 02:53",
+          "permalink": "/dumindunimdinuphotography/posts/931194847621592?ref=embed_post"
+        }
+      ],
+      "finalPosition": 26
+    },
+    {
+      "id": "raki-photo-05",
+      "title": "Black Sunday at St. Joseph's Church, Uyana, Moratuwa",
+      "originalUrl": "https://web.facebook.com/share/p/16RiZxXgqx/",
+      "originalRecordedDate": "2021-03-21",
+      "canonicalPostUrl": "https://www.facebook.com/RakinduFernandoPhotography/posts/black-sunday-7th-march-2021-at-st-josephs-church-uyana-moratuwa-organized-by-the/132698062093579/",
+      "publication": {
+        "status": "verified",
+        "date": "2021-03-07",
+        "timestamp": "2021-03-07T07:59:25Z",
+        "timezone": "UTC",
+        "source": "Facebook public post embed header",
+        "evidenceUrl": "https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2FRakinduFernandoPhotography%2Fposts%2F132698062093579%2F&show_text=true&width=500",
+        "retrievedAt": "2026-10-22",
+        "unixTimestamp": 1615103965,
+        "headerPermalink": "/RakinduFernandoPhotography/posts/132698062093579?ref=embed_post",
+        "visibleTooltip": "Saturday 6 March 2021 at 23:59",
+        "responseSha256": "dc2039fb3e9ec9e964787b57a7d528c692937b58989dfd0d502245878e5c6bea",
+        "httpStatus": "200"
+      },
+      "allTimestampCandidates": [
+        {
+          "unix": "1615103965",
+          "visibleTooltip": "Saturday 6 March 2021 at 23:59",
+          "permalink": "/RakinduFernandoPhotography/posts/132698062093579?ref=embed_post"
+        }
+      ],
+      "finalPosition": 27
+    },
+    {
+      "id": "raki-photo-04",
+      "title": "Crib Competition 2020 at St. Joseph's Church, Uyana, Moratuwa",
+      "originalUrl": "https://web.facebook.com/share/p/16HzPT2kVr/",
+      "originalRecordedDate": "2020-12-29",
+      "canonicalPostUrl": "https://www.facebook.com/RakinduFernandoPhotography/posts/crib-competition-2020-at-st-josephs-church-uyana-moratuwa-organized-by-stjosephs/105973838099335/",
+      "publication": {
+        "status": "verified",
+        "date": "2020-12-29",
+        "timestamp": "2020-12-29T14:29:52Z",
+        "timezone": "UTC",
+        "source": "Facebook public post embed header",
+        "evidenceUrl": "https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2FRakinduFernandoPhotography%2Fposts%2F105973838099335%2F&show_text=true&width=500",
+        "retrievedAt": "2026-10-22",
+        "unixTimestamp": 1609252192,
+        "headerPermalink": "/RakinduFernandoPhotography/posts/105973838099335?ref=embed_post",
+        "visibleTooltip": "Tuesday 29 December 2020 at 06:29",
+        "responseSha256": "2a82cf6f01019b226702a4c23d723663ce8f01dc7e7ede2212b6fa3255a67370",
+        "httpStatus": "200"
+      },
+      "allTimestampCandidates": [
+        {
+          "unix": "1609252192",
+          "visibleTooltip": "Tuesday 29 December 2020 at 06:29",
+          "permalink": "/RakinduFernandoPhotography/posts/105973838099335?ref=embed_post"
+        }
+      ],
+      "finalPosition": 28
+    }
+  ]
+}

@@ -1,5 +1,7 @@
 # Validation record
 
+The latest local audit is recorded in `TECHNICAL_AUDIT.md`, dated 17 October 2026. It supersedes the test totals below. The browser observations below are historical and were not repeated in the current session.
+
 Verified on 4 October 2026.
 
 ## Production checks

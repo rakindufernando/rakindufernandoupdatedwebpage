@@ -29,7 +29,7 @@ function ScreenViewer({ active, select, close }: { active: number; select: (inde
       <div className="tt-viewer-panel">
         <header><div><small>TechTrend / Original design</small><h2 id="tt-viewer-title">{screen.label}</h2></div><button type="button" autoFocus onClick={close} aria-label="Close screen viewer">Close ×</button></header>
         <div className="tt-viewer-image" onTouchStart={(event) => { swipe.current = event.touches.length === 1 ? { x: event.touches[0].clientX, y: event.touches[0].clientY } : null; }} onTouchCancel={() => { swipe.current = null; }} onTouchEnd={(event) => {
-          if (swipe.current) {
+          if (swipe.current && event.changedTouches.length === 1) {
             const dx = event.changedTouches[0].clientX - swipe.current.x;
             const dy = event.changedTouches[0].clientY - swipe.current.y;
             if (Math.abs(dx) > 55 && Math.abs(dx) > Math.abs(dy) * 1.5) step(dx < 0 ? 1 : -1);
@@ -80,7 +80,7 @@ export default function TechTrendExperience({ children }: { children: ReactNode 
         const select = gsap.utils.selector(root);
 
         gsap.from(select(".tt-hero-title > span"), { y: 25, rotationX: 5, transformPerspective: 1000, duration: 1, stagger: 0.09, ease: "power3.out", clearProps: "transform" });
-        gsap.from(select(".tt-hero-phone"), { y: cinematic ? 55 : 20, duration: 1.15, stagger: 0.1, ease: "power3.out", clearProps: "transform" });
+        gsap.from(select(".tt-hero-art"), { y: cinematic ? 55 : 20, duration: 1.15, stagger: 0.1, ease: "power3.out", clearProps: "transform" });
         select(".tt-reveal, .tt-section-title").forEach((item: HTMLElement) => {
           if (item.getBoundingClientRect().top < window.innerHeight) return;
           gsap.from(item, { y: cinematic ? 30 : 14, opacity: 0.25, duration: 0.8, ease: "power3.out", clearProps: "transform,opacity", scrollTrigger: { trigger: item, start: "top 94%", once: true } });

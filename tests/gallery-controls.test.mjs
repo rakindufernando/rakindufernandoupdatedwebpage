@@ -32,6 +32,10 @@ async function viewer(path, exportName, props, screenData) {
 }
 
 function exercise(app) {
+  const emptyTouchStage = flatten(app.render()).find(n => n.props?.onTouchStart);
+  emptyTouchStage.props.onTouchStart({ touches: [{ clientX: 200, clientY: 100 }] });
+  assert.doesNotThrow(() => emptyTouchStage.props.onTouchEnd({ changedTouches: [] }));
+  assert.equal(app.active, 0, 'An empty touchend must not advance the gallery');
   const count = app.images.length;
   for (let i = 0; i < count; i++) {
     const root = app.render();

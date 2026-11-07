@@ -5,7 +5,7 @@ import test from 'node:test';
 import worker from '../dist/server/index.js';
 
 const client = resolve('dist/client');
-const paths = ['/', ...['ui-ux-design', 'software-development', 'graphic-design', 'videography', 'photography'].map(slug => `/work/${slug}`), '/work/ui-ux-design/techtrend', '/work/software-development/pos-system'];
+const paths = ['/', ...['ui-ux-design', 'software-development', 'graphic-design', 'videography', 'photography'].map(slug => `/work/${slug}`), '/work/ui-ux-design/techtrend', '/work/software-development/pos-system', '/photography_rakistudios.html'];
 const env = { ASSETS: { fetch: async () => new Response('Not found', { status: 404 }) } };
 const ctx = { waitUntil() {}, passThroughOnException() {} };
 

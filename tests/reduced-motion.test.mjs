@@ -15,6 +15,30 @@ async function loadComponent(path, globals, modules) {
   return exports;
 }
 
+for (const paused of [false, true]) {
+  test(`Photography ${paused ? 'paused' : 'reduced motion'} never imports GSAP`, async () => {
+    const { default: PhotographyExperience } = await loadComponent('../app/components/photography/PhotographyExperience.tsx', { window: { matchMedia: () => ({ matches: true }) } }, {
+      react: { useRef: () => ({ current: {} }), useContext: () => paused, useEffect: effect => effect() },
+      'react/jsx-runtime': { jsx: () => null, jsxs: () => null },
+      '../MotionPreference': { MotionPreference: {} },
+      './PhotographyLightbox': { default: () => null },
+      './PhotographyCamera': { default: () => null },
+    });
+    PhotographyExperience({ children: null });
+    await new Promise(setImmediate);
+  });
+  test(`Photography gallery ${paused ? 'paused' : 'reduced motion'} never imports GSAP`, async () => {
+    const { default: PhotographyGallery } = await loadComponent('../app/components/photography/PhotographyGallery.tsx', { window: { matchMedia: () => ({ matches: true }) } }, {
+      react: { useRef: () => ({ current: {} }), useContext: () => paused, useEffect: effect => effect(), useState: value => [value, () => {}], useMemo: effect => effect() },
+      'react/jsx-runtime': { jsx: () => null, jsxs: () => null },
+      '../MotionPreference': { MotionPreference: {} },
+      '../../lib/photography': { collections: [], photos: [], filterPhotos: () => [] },
+    });
+    PhotographyGallery();
+    await new Promise(setImmediate);
+  });
+}
+
 test('failed motion initialization reverts partially installed animations', async () => {
   let reverted = 0;
   const gsap = { registerPlugin() {}, matchMedia: () => ({ add: () => { throw new Error('Simulated initialization failure'); }, revert: () => reverted++ }) };

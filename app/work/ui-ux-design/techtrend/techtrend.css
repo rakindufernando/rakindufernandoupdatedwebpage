@@ -163,6 +163,14 @@
 .tt-embed-bar { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 20px; padding: 20px 24px; color: var(--tt-body); font: .8125rem/1.5 var(--font-geist-mono), monospace; border-bottom: 1px solid var(--line); }
 .tt-embed-bar > span:first-child { color: var(--cyan); }
 .tt-figma-frame iframe { display: block; width: 100%; height: clamp(470px, 70vh, 820px); border: 0; background: var(--panel); }
+.tt-figma-controls { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px; padding: 24px; }
+.tt-figma-controls p, .tt-figma-help { color: var(--tt-body); font-size: .875rem; line-height: 1.75; }
+.tt-figma-controls button { cursor: pointer; white-space: normal; text-align: center; }
+.tt-figma-screens { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(8px, 3vw, 32px); padding: 0 clamp(16px, 5vw, 60px) 32px; }
+.tt-figma-screens a { display: grid; gap: 12px; min-width: 0; align-content: start; }
+.tt-figma-screens img { display: block; width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--line); }
+.tt-figma-screens span { color: var(--tt-body); font-size: .8125rem; text-align: center; overflow-wrap: anywhere; }
+.tt-figma-help { padding: 20px 24px; border-top: 1px solid var(--line); }
 .tt-case .tt-embed-fallback { margin-top: 22px; color: var(--muted); font-size: .875rem; line-height: 1.75; }
 .tt-embed-fallback a { color: var(--cyan); text-decoration: underline; text-underline-offset: 4px; }
 .tt-reflection { border-top: 1px solid var(--line); }

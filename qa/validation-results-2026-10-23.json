@@ -1,0 +1,49 @@
+{
+  "completedAt": "2026-10-23",
+  "checks": [
+    {
+      "command": "npm run build",
+      "exitCode": 0,
+      "note": "Executed directly and again inside npm test"
+    },
+    {
+      "command": "npm run lint",
+      "exitCode": 0
+    },
+    {
+      "command": "npm run typecheck",
+      "exitCode": 0
+    },
+    {
+      "command": "npm test",
+      "exitCode": 0,
+      "passed": 82,
+      "failed": 0,
+      "skipped": 0
+    }
+  ],
+  "browser": {
+    "engine": "Chromium through supported preview API",
+    "canonicalPagesChecked": 9,
+    "allPageWidths": [
+      320,
+      768,
+      1440
+    ],
+    "additionalPhotographyWidths": [
+      390,
+      1024,
+      1920
+    ],
+    "horizontalOverflowObserved": false,
+    "applicationConsoleErrorsObserved": false,
+    "webgl2Available": false,
+    "gpuAppearanceVerified": false,
+    "measuredFPS": null,
+    "physicalDeviceTesting": false
+  },
+  "publicationEvidence": "facebook-publication-dates-2026-10-22.json",
+  "externalEvidence": "external-links-2026-10-22.json",
+  "githubModified": false,
+  "deployed": false
+}

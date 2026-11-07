@@ -1,0 +1,975 @@
+{
+  "checkedAt": "2026-10-17",
+  "method": "Read-only HTTP GET for pages and external links; HTTP HEAD for live asset references. Not browser playback or rendering tests.",
+  "external": [
+    {
+      "url": "https://rakindufernando.lk/ecommerce-app.html",
+      "status": 200,
+      "title": "TechTrend - Rakindu Fernando",
+      "error": null
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=9hmEK4XXKAI&t=5s",
+      "status": 200,
+      "title": "බක්මහ උළෙල 2025 - YouTube",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/4tqipGD8lFk",
+      "status": 200,
+      "title": "Crowned Queens | RAKI STUDIOS - YouTube",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/yco0w90Bz-I",
+      "status": 200,
+      "title": "St.Sebastian's Church Moratuwa | 150th Jubilee Celebration  2025 | Procession | Final Blessing ❤️🤍 - YouTube",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/9UI1FGFzTL8",
+      "status": 200,
+      "title": "Wedding Surprise Dance 🕺🏻💃🏻 | Disni & Dilanka Wedding 💍 | RAKI STUDIOS - YouTube",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/e6YeyzdLJKc",
+      "status": 200,
+      "title": "Adawan Wu Denethin Galana | අඩවන් වූ දෙනෙතින් ගලනා | HNB වෙසක් කලාපය 2024 - YouTube",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/ixzpTfnw1x4",
+      "status": 200,
+      "title": "Dileepa & Tharindu's Church Wedding Day - YouTube",
+      "error": null
+    },
+    {
+      "url": "https://rakindufernando.lk/pos_system.html",
+      "status": 200,
+      "title": "POS System - Rakindu Fernando",
+      "error": null
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=Xn4UksdznjQ",
+      "status": 200,
+      "title": "St. Joseph's Church Uyana Moratuwa - YouTube",
+      "error": null
+    },
+    {
+      "url": "https://rakindufernando.lk/photography_rakistudios.html",
+      "status": 200,
+      "title": "Photography – Rakindu Fernando",
+      "error": null
+    },
+    {
+      "url": "https://github.com/rakindufernando",
+      "status": 200,
+      "title": "rakindufernando (Rakindu Fernando) · GitHub",
+      "error": null
+    },
+    {
+      "url": "https://www.linkedin.com/in/rakindu-fernando-78a665233",
+      "status": 999,
+      "title": null,
+      "error": null
+    },
+    {
+      "url": "https://www.instagram.com/_rakinduu_/",
+      "status": 200,
+      "title": "Rakindu Fernando (@_rakinduu_) • Instagram photos and videos",
+      "error": null
+    },
+    {
+      "url": "https://www.facebook.com/rakindu.fernando",
+      "status": 200,
+      "title": "Rakindu Fernando",
+      "error": null
+    },
+    {
+      "url": "https://www.youtube.com/@rakistudios",
+      "status": 200,
+      "title": "RAKI STUDIOS  - YouTube",
+      "error": null
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=mfne3iy8b4Q",
+      "status": 200,
+      "title": "🚀 Excited to share my latest UI/UX design prototype! 🎨 - YouTube",
+      "error": null
+    },
+    {
+      "url": "https://www.youtube.com/embed/mfne3iy8b4Q",
+      "status": 200,
+      "title": "YouTube",
+      "error": null
+    },
+    {
+      "url": "https://www.figma.com/design/qOxPxrN0djjVSwvBCW0I1j/Protltypes-Of-TechTrend-70793?node-id=0-1",
+      "status": 200,
+      "title": "Site Unavailable",
+      "error": null
+    },
+    {
+      "url": "https://embed.figma.com/design/qOxPxrN0djjVSwvBCW0I1j/Protltypes-Of-TechTrend-70793?node-id=0-1&embed-host=share",
+      "status": 200,
+      "title": "Site Unavailable",
+      "error": null
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=-3z3Zg9n6jM",
+      "status": 200,
+      "title": "🚀 Excited to share my latest software development project! 💻 - YouTube",
+      "error": null
+    },
+    {
+      "url": "https://www.youtube.com/embed/-3z3Zg9n6jM?si=2nx-h8SUCLwJFOWh",
+      "status": 200,
+      "title": "YouTube",
+      "error": null
+    },
+    {
+      "url": "https://www.facebook.com/share/p/1F7EiK29RG/",
+      "status": 200,
+      "title": "26 looks for a special 26th... - Rakindu Fernando Photography",
+      "error": null
+    },
+    {
+      "url": "https://www.facebook.com/share/p/1Gb9KXcDtJ/",
+      "status": 200,
+      "title": "Oshani's 21st\n\n©All images... - Rakindu Fernando Photography",
+      "error": null
+    },
+    {
+      "url": "https://web.facebook.com/share/p/1ZpH4fgNsw/",
+      "status": 200,
+      "title": "Golden Wedding Anniversary... - Rakindu Fernando Photography",
+      "error": null
+    },
+    {
+      "url": "https://web.facebook.com/share/p/1YUwYprarm/",
+      "status": 200,
+      "title": "Trip to Ella & Nuwara Eliya... - Rakindu Fernando Photography",
+      "error": null
+    },
+    {
+      "url": "https://web.facebook.com/share/p/1Ygo8y42uw/",
+      "status": 200,
+      "title": "Dilaksha's 21st \n\n©All... - Rakindu Fernando Photography",
+      "error": null
+    },
+    {
+      "url": "https://web.facebook.com/share/p/1ArbMBdEZn/",
+      "status": 200,
+      "title": "Ramona's 25th Birthday... - Rakindu Fernando Photography",
+      "error": null
+    },
+    {
+      "url": "https://web.facebook.com/share/p/1C2CUNmcW6/",
+      "status": 200,
+      "title": "Dumindu's 21\n\n©All images... - Rakindu Fernando Photography",
+      "error": null
+    },
+    {
+      "url": "https://web.facebook.com/share/p/1Tia76xj9d/",
+      "status": 200,
+      "title": "©All images appearing in... - Rakindu Fernando Photography",
+      "error": null
+    },
+    {
+      "url": "https://web.facebook.com/share/p/15f5GXmg9U/",
+      "status": 200,
+      "title": "©All images appearing in... - Rakindu Fernando Photography",
+      "error": null
+    },
+    {
+      "url": "https://web.facebook.com/share/p/1BLDsHE16v/",
+      "status": 200,
+      "title": "HNB වෙසක් කලාපය 2024... - Rakindu Fernando Photography",
+      "error": null
+    },
+    {
+      "url": "https://www.facebook.com/share/p/1Crfd3y9it/?mibextid=wwXIfr",
+      "status": 200,
+      "title": "Dilshi's 21\n\n©All images... - Rakindu Fernando Photography",
+      "error": null
+    },
+    {
+      "url": "https://web.facebook.com/share/p/16ZFG1CrpH/",
+      "status": 200,
+      "title": "©All images appearing in... - Rakindu Fernando Photography",
+      "error": null
+    },
+    {
+      "url": "https://web.facebook.com/share/p/1EYwrdwxJP/",
+      "status": 200,
+      "title": "Hashen's 21\n\n©All images... - Rakindu Fernando Photography",
+      "error": null
+    },
+    {
+      "url": "https://web.facebook.com/RakinduFernandoPhotography/posts/pfbid0LdduTBSXsQMYJQHNe8nvwFQ5omm7tpEsoE7dvar5oTmH44ppZfUgkqRmUK66ZRwQl",
+      "status": 200,
+      "title": "©All images appearing in... - Rakindu Fernando Photography",
+      "error": null
+    },
+    {
+      "url": "https://web.facebook.com/RakinduFernandoPhotography/posts/pfbid0HXDrVcFx3QdYuE1hwcpRSTaBAs4hyfR2nWh8T6czrMDceRuH7CjPKuZABNbSBx2Ml",
+      "status": 200,
+      "title": "Rakindu Fernando... - Rakindu Fernando Photography",
+      "error": null
+    },
+    {
+      "url": "https://web.facebook.com/share/p/15SRDwE9LG/",
+      "status": 200,
+      "title": "Ramona's 24th Birthday... - Rakindu Fernando Photography",
+      "error": null
+    },
+    {
+      "url": "https://web.facebook.com/share/p/1ARRaEHtAB/",
+      "status": 200,
+      "title": "#rakistudios\n©All images... - Rakindu Fernando Photography",
+      "error": null
+    },
+    {
+      "url": "https://web.facebook.com/share/p/1JTETyMbp3/",
+      "status": 200,
+      "title": "Family day out at... - Rakindu Fernando Photography",
+      "error": null
+    },
+    {
+      "url": "https://web.facebook.com/share/p/1FLb5XJk6A/",
+      "status": 200,
+      "title": "Weerahannadige Family... - Rakindu Fernando Photography",
+      "error": null
+    },
+    {
+      "url": "https://web.facebook.com/share/p/1L7QRj24WB/",
+      "status": 200,
+      "title": "Rakindu Fernando Photography",
+      "error": null
+    },
+    {
+      "url": "https://web.facebook.com/share/p/1BZaHS3KXZ/",
+      "status": 200,
+      "title": "Princess Of Wales' College... - Rakindu Fernando Photography",
+      "error": null
+    },
+    {
+      "url": "https://web.facebook.com/share/p/1PdxYU9yvi/",
+      "status": 200,
+      "title": "FIRST HOLY COMMUNION - 20th... - Rakindu Fernando Photography",
+      "error": null
+    },
+    {
+      "url": "https://web.facebook.com/share/p/1AYMJcub7W/",
+      "status": 200,
+      "title": "Liyan's 3rd Birthday... - Rakindu Fernando Photography",
+      "error": null
+    },
+    {
+      "url": "https://web.facebook.com/share/p/1678sJFTnb/",
+      "status": 200,
+      "title": "BABY LISARA'S FIRST... - Rakindu Fernando Photography",
+      "error": null
+    },
+    {
+      "url": "https://web.facebook.com/share/p/1aE85REf3k/",
+      "status": 200,
+      "title": "සෞබාග්‍යා දැක්ම වැඩසටහන... - Rakindu Fernando Photography",
+      "error": null
+    },
+    {
+      "url": "https://web.facebook.com/share/p/16RiZxXgqx/",
+      "status": 200,
+      "title": "Black Sunday, 7th March... - Rakindu Fernando Photography",
+      "error": null
+    },
+    {
+      "url": "https://web.facebook.com/share/p/16LRiD9Bfh/",
+      "status": 200,
+      "title": "Women's day at Divisional... - Rakindu Fernando Photography",
+      "error": null
+    },
+    {
+      "url": "https://web.facebook.com/share/p/16HzPT2kVr/",
+      "status": 200,
+      "title": "Crib competition 2020 at... - Rakindu Fernando Photography",
+      "error": null
+    },
+    {
+      "url": "https://web.facebook.com/rakindu.fernando",
+      "status": 200,
+      "title": "Facebook",
+      "error": null
+    }
+  ],
+  "livePages": [
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/",
+      "status": 200,
+      "title": "Rakindu Fernando | Software Engineer, UI UX Designer & Creative Designer"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/work/ui-ux-design",
+      "status": 200,
+      "title": "UI UX Design | Rakindu Fernando"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/work/software-development",
+      "status": 200,
+      "title": "Software Development | Rakindu Fernando"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/work/graphic-design",
+      "status": 200,
+      "title": "Graphic Design | Rakindu Fernando"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/work/videography",
+      "status": 200,
+      "title": "Videography | Rakindu Fernando"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/work/photography",
+      "status": 200,
+      "title": "Photography | Rakindu Fernando"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/work/ui-ux-design/techtrend",
+      "status": 200,
+      "title": "TechTrend E-commerce App UI UX Case Study | Rakindu Fernando"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/work/software-development/pos-system",
+      "status": 200,
+      "title": "POS System Software Engineering Case Study | Rakindu Fernando"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/photography_rakistudios.html",
+      "status": 200,
+      "title": "Raki Studios Photography | Rakindu Fernando"
+    }
+  ],
+  "liveAssets": [
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/assets/CategoryExperience-C0MDHJjQ.js",
+      "status": 200,
+      "type": "text/javascript"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/assets/HeroName-DqiNlofg.js",
+      "status": 200,
+      "type": "text/javascript"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/assets/MotionPreference-Cxiwchqi.js",
+      "status": 200,
+      "type": "text/javascript"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/assets/POSExperience-4d5iE0FA.js",
+      "status": 200,
+      "type": "text/javascript"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/assets/PhotographyExperience-E849HTFW.js",
+      "status": 200,
+      "type": "text/javascript"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/assets/PhotographyGallery-B0XDZqmt.js",
+      "status": 200,
+      "type": "text/javascript"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/assets/PortfolioShell-BlM8gqS5.js",
+      "status": 200,
+      "type": "text/javascript"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/assets/SiteLink-CPgd0tvZ.js",
+      "status": 200,
+      "type": "text/javascript"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/assets/TechTrendExperience-6K5vw4IB.js",
+      "status": 200,
+      "type": "text/javascript"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/assets/framework-DjPHiq1u.js",
+      "status": 200,
+      "type": "text/javascript"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/assets/index-CTclvKC5.css",
+      "status": 200,
+      "type": "text/css"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/assets/index-D9dEvYrF.js",
+      "status": 200,
+      "type": "text/javascript"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/assets/layout-segment-context-ClexrCOu.js",
+      "status": 200,
+      "type": "text/javascript"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/assets/photography-DBVSs2q7.js",
+      "status": 200,
+      "type": "text/javascript"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/assets/project-routes-DWK1pUCW.js",
+      "status": 200,
+      "type": "text/javascript"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/assets/rolldown-runtime-S-ySWqyJ.js",
+      "status": 200,
+      "type": "text/javascript"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/fonts/geist-8ac0455e797f/geist-98bbbccb.woff2",
+      "status": 200,
+      "type": "application/octet-stream"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/logos/hnb.webp",
+      "status": 200,
+      "type": "application/octet-stream"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/logos/raki-studios.webp",
+      "status": 200,
+      "type": "application/octet-stream"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/logos/red-productions.webp",
+      "status": 200,
+      "type": "application/octet-stream"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/logos/sas-creative.webp",
+      "status": 200,
+      "type": "application/octet-stream"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/logos/sjc-media.webp",
+      "status": 200,
+      "type": "application/octet-stream"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/photography/gear-01.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/photography/gear-02.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/photography/gear-03.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/photography/gear-04.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/photography/gear-05.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/photography/gear-06.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/photography/gear-07.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/photography/photo-01.jpg",
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/photography/photo-02.jpg",
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/photography/photo-03.jpg",
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/photography/photo-04.jpg",
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/photography/photo-05.jpg",
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/photography/photo-06.jpg",
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/photography/photo-07.jpg",
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/photography/photo-08.jpg",
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/photography/photo-09.jpg",
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/photography/photo-10.jpg",
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/photography/photo-11.jpg",
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/photography/photo-12.jpg",
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/photography/photo-13.jpg",
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/photography/photo-14.jpg",
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/photography/photo-15.jpg",
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/photography/photo-16.jpg",
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/photography/photo-17.jpg",
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/photography/photo-18.jpg",
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/photography/photo-19.jpg",
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/photography/photo-20.jpg",
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/photography/photo-21.jpg",
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/photography/photo-22.jpg",
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/photography/photo-23.jpg",
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/photography/photo-24.jpg",
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/photography/photo-25.jpg",
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/photography/photo-26.jpg",
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/photography/photo-27.jpg",
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/photography/photo-28.jpg",
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/photography/raki-studios-original.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/pos-system/screen-01.jpg",
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/pos-system/screen-02.jpg",
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/pos-system/screen-03.jpg",
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/pos-system/screen-04.jpg",
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/pos-system/screen-05.jpg",
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/pos-system/screen-06.jpg",
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/pos-system/screen-07.jpg",
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/pos-system/screen-08.jpg",
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/pos-system/screen-09.jpg",
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/profile/rakindu-fernando.webp",
+      "status": 200,
+      "type": "application/octet-stream"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/projects/093.webp",
+      "status": 200,
+      "type": "application/octet-stream"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/projects/150th-jubilee-celebration-2025.webp",
+      "status": 200,
+      "type": "application/octet-stream"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/projects/465112866-535715255855159-5462624802242375907-n.webp",
+      "status": 200,
+      "type": "application/octet-stream"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/projects/banner-253-03.webp",
+      "status": 200,
+      "type": "application/octet-stream"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/projects/calendar-for-the-year-2024.webp",
+      "status": 200,
+      "type": "application/octet-stream"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/projects/cashierpage.webp",
+      "status": 200,
+      "type": "application/octet-stream"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/projects/chessboard-1.webp",
+      "status": 200,
+      "type": "application/octet-stream"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/projects/christmas-poster-2024-edited.webp",
+      "status": 200,
+      "type": "application/octet-stream"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/projects/cover-of-hymn-sheet-vespress.webp",
+      "status": 200,
+      "type": "application/octet-stream"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/projects/crowned-queens-poster.webp",
+      "status": 200,
+      "type": "application/octet-stream"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/projects/crownedqueens.webp",
+      "status": 200,
+      "type": "application/octet-stream"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/projects/dila-invitation.webp",
+      "status": 200,
+      "type": "application/octet-stream"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/projects/dileepatharindu.webp",
+      "status": 200,
+      "type": "application/octet-stream"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/projects/e-commerce-mobile-application.webp",
+      "status": 200,
+      "type": "application/octet-stream"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/projects/hnb-wesak2024.webp",
+      "status": 200,
+      "type": "application/octet-stream"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/projects/new-car-wash-02.webp",
+      "status": 200,
+      "type": "application/octet-stream"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/projects/paper-add-sjc-english-2024.webp",
+      "status": 200,
+      "type": "application/octet-stream"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/projects/photographypreview.webp",
+      "status": 200,
+      "type": "application/octet-stream"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/projects/raki-studios.webp",
+      "status": 200,
+      "type": "application/octet-stream"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/projects/red-productions-logo.webp",
+      "status": 200,
+      "type": "application/octet-stream"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/projects/rev-fr-gyom-nonis-birthday.webp",
+      "status": 200,
+      "type": "application/octet-stream"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/projects/sjcvideo.webp",
+      "status": 200,
+      "type": "application/octet-stream"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/projects/st-sebastian-s-church-moratuwa-150th-english-corrected.webp",
+      "status": 200,
+      "type": "application/octet-stream"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/projects/st-sebastians-church-0222.webp",
+      "status": 200,
+      "type": "application/octet-stream"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/projects/videography-bakmaha-20225.webp",
+      "status": 200,
+      "type": "application/octet-stream"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/projects/wedding-invitation.webp",
+      "status": 200,
+      "type": "application/octet-stream"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/projects/wedding-surprise-dance-disni-dilanka-wedding.webp",
+      "status": 200,
+      "type": "application/octet-stream"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/techtrend/screen-01.jpg",
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/techtrend/screen-02.jpg",
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/techtrend/screen-03.jpg",
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/techtrend/screen-04.jpg",
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/techtrend/screen-05.jpg",
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/techtrend/screen-06.jpg",
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/techtrend/screen-07.jpg",
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/techtrend/screen-08.jpg",
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/techtrend/screen-09.jpg",
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/techtrend/screen-10.jpg",
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/techtrend/screen-11.jpg",
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/techtrend/screen-12.jpg",
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/techtrend/screen-13.jpg",
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/techtrend/screen-14.jpg",
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/techtrend/screen-15.jpg",
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/techtrend/screen-16.jpg",
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/techtrend/screen-17.jpg",
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/techtrend/screen-18.jpg",
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/techtrend/screen-19.jpg",
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/techtrend/screen-20.jpg",
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/techtrend/screen-21.jpg",
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/techtrend/screen-22.jpg",
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/techtrend/screen-23.jpg",
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/techtrend/screen-24.jpg",
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/techtrend/screen-25.jpg",
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/techtrend/screen-26.jpg",
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/techtrend/screen-27.jpg",
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/techtrend/screen-28.jpg",
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://rakindu-immersive-portfolio.rakindufernando.chatgpt.site/media/techtrend/techtrend-cover.jpg",
+      "status": 200,
+      "type": "image/jpeg"
+    }
+  ]
+}
