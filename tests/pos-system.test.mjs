@@ -67,7 +67,7 @@ test('all nine screenshot files match their original repository Git blobs and pr
     assert.equal(original.subarray(0, 2).toString('hex'), 'ffd8', asset.src);
   }
   const projectData = await readFile(new URL('../app/portfolio-data.json', import.meta.url));
-  assert.equal(createHash('sha1').update(`blob ${projectData.length}\0`).update(projectData).digest('hex'), '95ea763ee9ce7c6c3fb94e5f90fdb69f80a7d1a6');
+  assert.equal(createHash('sha1').update(`blob ${projectData.length}\0`).update(projectData).digest('hex'), '1a05ae6f6927bc4f67ea714824407df091e8c930');
 });
 
 test('category links reach POS, the old URL redirects and unknown projects remain 404', async () => {

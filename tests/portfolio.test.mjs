@@ -47,6 +47,13 @@ for (const [slug, value, title] of categories) {
   });
 }
 
+test('Graphic Design features the Avurudu poster above the collection and lists it first', async () => {
+  const html = decode(await (await render('/work/graphic-design')).text());
+  const hero = html.match(/<section id="category-top"[^>]*>(.*?)<\/section>/s)?.[1] ?? '';
+  assert.match(hero, /<button[^>]*aria-haspopup="dialog"[^>]*>\s*<img[^>]*src="\/media\/projects\/sas-creative-avurudu-2026\.webp"/);
+  assert.equal(html.match(/<article[^>]+id="(project-\d+)"/)?.[1], 'project-28');
+});
+
 test('invalid categories and nonexistent pages return HTTP 404', async () => {
   for (const path of ['/work/invalid-category', '/work/UI-UX-Design', '/missing-page']) {
     const response = await render(path);

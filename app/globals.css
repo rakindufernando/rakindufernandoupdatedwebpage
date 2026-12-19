@@ -329,7 +329,11 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .category-page.technical .category-hero-image { transform: none; border-color: rgba(var(--electric-blue-rgb),.3); background-image: linear-gradient(rgba(var(--electric-blue-rgb),.05) 1px, transparent 1px), linear-gradient(90deg, rgba(var(--electric-blue-rgb),.05) 1px, transparent 1px); background-size: 24px 24px; padding: 35px; }
 .category-page.interface .category-hero-image { border-radius: 18px; padding: 18px; background: #102735; }
 .category-page.interface .category-hero-image img, .category-page.technical .category-hero-image img { object-fit: contain; }
-.category-page.editorial .category-hero-image { transform: rotate(4deg); height: 460px; width: 43%; }
+.featured-design { position: relative; z-index: 2; flex: 1; display: grid; grid-template-columns: 58% 42%; align-items: center; padding-block: 26px; }
+.featured-design .category-title { margin: 0; }
+.featured-poster { justify-self: center; width: min(100%, clamp(250px, 34svh, 360px)); padding: 0; border: 1px solid var(--line); transform: rotate(2deg); cursor: zoom-in; box-shadow: 0 16px 42px rgba(0,0,0,.38); }
+.featured-poster img { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: contain; }
+.featured-poster:hover { border-color: var(--cyan); }
 .category-page.cinematic .category-hero-image { transform: none; width: 66%; right: 0; height: 400px; border-right: 0; }
 .category-page.photographic .category-hero-image { transform: none; width: 54%; top: 220px; height: 490px; }
 .category-projects { padding-top: 100px; padding-bottom: 0; }
@@ -426,7 +430,9 @@ dialog.project-modal::backdrop { background: rgba(2,4,7,.84); backdrop-filter: b
   .category-hero-top > span:last-child { padding: 7px 10px; }
   .category-title { font-size: clamp(3.6rem,15vw,6rem); margin: 40px 0 185px; }
   .category-page.technical .category-title { font-size: clamp(2.45rem,10.8vw,4.7rem); }
-  .category-hero-image, .category-page.editorial .category-hero-image, .category-page.photographic .category-hero-image, .category-page.cinematic .category-hero-image { width: 78%; height: 285px; right: 22px; top: 295px; transform: none; opacity: .52; }
+  .category-hero-image, .category-page.photographic .category-hero-image, .category-page.cinematic .category-hero-image { width: 78%; height: 285px; right: 22px; top: 295px; transform: none; opacity: .52; }
+  .featured-design { grid-template-columns: 1fr; gap: 24px; padding-block: 22px 26px; }
+  .featured-poster { width: min(62vw, 240px); transform: none; }
   .category-page.technical .category-hero-image { padding: 12px; top: 240px; }
   .category-hero-image > div { background: linear-gradient(90deg, rgba(5,7,11,.6), rgba(5,7,11,.1)),linear-gradient(0deg,rgba(5,7,11,.6),transparent); }
   .category-hero-bottom { display: block; margin-top: auto; padding-top: 24px; }

@@ -13,6 +13,7 @@ type Props = { category: Category; projects: Project[]; cover?: Project; nextCat
 
 export default function CategoryExperience({ category, projects, cover, nextCategory, nextCount }: Props) {
   const [selected, setSelected] = useState<Project | null>(null);
+  const featured = category.slug === "graphic-design" ? projects[0] : undefined;
   useEffect(() => {
     const sync = () => { setSelected(projects.find((project) => `#${project.id}` === window.location.hash) ?? null); };
     sync();
@@ -30,14 +31,33 @@ export default function CategoryExperience({ category, projects, cover, nextCate
     else { window.history.replaceState(window.history.state, "", window.location.pathname + window.location.search); setSelected(null); }
   };
 
+  const heading = (
+    <h1 id="category-title" className="category-title" aria-label={category.name}>
+      {category.lines.map((line, index) => (
+        <span key={line} className="title-line"><span className="hero-reveal" aria-hidden="true">{index === 1 ? <em>{line}</em> : line}</span></span>
+      ))}
+    </h1>
+  );
+
   return (
     <PortfolioShell key={category.slug} categoryPage personality={category.personality}>
       <section id="category-top" className="category-hero section-pad" aria-labelledby="category-title">
         <Link href="/#work" className="back-to-work hero-reveal"><span aria-hidden="true">↖</span> Back to Work</Link>
         <nav className="breadcrumbs" aria-label="Breadcrumb"><Link href="/">Home</Link><span aria-hidden="true">/</span><span aria-current="page">{category.name}</span></nav>
         <div className="category-hero-top hero-reveal"><span>Selected work / {category.number}</span><span>{projectCount(projects.length)}</span></div>
-        <div className="category-hero-image hero-reveal" aria-hidden="true">{cover && <img src={cover.images[0]} alt="" decoding="async" fetchPriority="high" data-parallax-image />}<div /></div>
-        <h1 id="category-title" className="category-title" aria-label={category.name}>{category.lines.map((line, index) => <span key={line} className="title-line"><span className="hero-reveal" aria-hidden="true">{index === 1 ? <em>{line}</em> : line}</span></span>)}</h1>
+        {featured ? (
+          <div className="featured-design">
+            {heading}
+            <button type="button" className="featured-poster" aria-haspopup="dialog" aria-label={`Open featured poster, ${featured.title}`} onClick={() => openProject(featured)}>
+              <img src={featured.images[0]} alt={featured.title} decoding="async" fetchPriority="high" />
+            </button>
+          </div>
+        ) : (
+          <>
+            <div className="category-hero-image hero-reveal" aria-hidden="true">{cover && <img src={cover.images[0]} alt="" decoding="async" fetchPriority="high" data-parallax-image />}<div /></div>
+            {heading}
+          </>
+        )}
         <div className="category-hero-bottom"><p className="hero-reveal">{category.introduction}</p><a className="category-scroll hero-reveal" href="#category-projects"><span className="scroll-cue"><i aria-hidden="true" /> Scroll to explore</span><span aria-hidden="true">↓</span></a></div>
         <span className="category-hero-number" aria-hidden="true">{category.number}</span>
       </section>
