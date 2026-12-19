@@ -7,13 +7,14 @@ import type { Category, Project } from "../lib/portfolio";
 import { projectCount } from "../lib/format";
 import { projectDetailPath } from "../lib/project-routes";
 import PortfolioShell from "./PortfolioShell";
+import FeaturedPhone from "./phone/FeaturedPhone";
 const ProjectGallery = lazy(() => import("./ProjectGallery"));
 
 type Props = { category: Category; projects: Project[]; cover?: Project; nextCategory: Category; nextCount: number };
 
 export default function CategoryExperience({ category, projects, cover, nextCategory, nextCount }: Props) {
   const [selected, setSelected] = useState<Project | null>(null);
-  const featured = category.slug === "graphic-design" ? projects[0] : undefined;
+  const featured = category.slug === "graphic-design" ? projects.find(project => project.id === "project-28") : undefined;
   useEffect(() => {
     const sync = () => { setSelected(projects.find((project) => `#${project.id}` === window.location.hash) ?? null); };
     sync();
@@ -40,7 +41,7 @@ export default function CategoryExperience({ category, projects, cover, nextCate
   );
 
   return (
-    <PortfolioShell key={category.slug} categoryPage personality={category.personality}>
+    <PortfolioShell key={category.slug} categoryPage personality={category.personality} background={featured ? "custom" : "portfolio"}>
       <section id="category-top" className="category-hero section-pad" aria-labelledby="category-title">
         <Link href="/#work" className="back-to-work hero-reveal"><span aria-hidden="true">↖</span> Back to Work</Link>
         <nav className="breadcrumbs" aria-label="Breadcrumb"><Link href="/">Home</Link><span aria-hidden="true">/</span><span aria-current="page">{category.name}</span></nav>
@@ -48,9 +49,7 @@ export default function CategoryExperience({ category, projects, cover, nextCate
         {featured ? (
           <div className="featured-design">
             {heading}
-            <button type="button" className="featured-poster" aria-haspopup="dialog" aria-label={`Open featured poster, ${featured.title}`} onClick={() => openProject(featured)}>
-              <img src={featured.images[0]} alt={featured.title} decoding="async" fetchPriority="high" />
-            </button>
+            <FeaturedPhone project={featured} onOpen={() => openProject(featured)} />
           </div>
         ) : (
           <>

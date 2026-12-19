@@ -37,6 +37,10 @@ for (const [slug, value, title] of categories) {
     const found = [...html.matchAll(/<article[^>]+id="(project-\d+)"/g)].map((match) => match[1]);
     const expected = projects.filter((project) => project.category === value);
     assert.deepEqual(found, expected.map((project) => project.id));
+    if (slug !== 'graphic-design') {
+      assert.doesNotMatch(html, /class="featured-phone"|social-screen\.svg/);
+      assert.match(html, /class="category-hero-image hero-reveal"/);
+    }
     assert.ok(html.includes(`<title>${title} | Rakindu Fernando</title>`));
     assert.ok(html.includes('name="description"'));
     for (const project of expected) {
@@ -50,7 +54,13 @@ for (const [slug, value, title] of categories) {
 test('Graphic Design features the Avurudu poster above the collection and lists it first', async () => {
   const html = decode(await (await render('/work/graphic-design')).text());
   const hero = html.match(/<section id="category-top"[^>]*>(.*?)<\/section>/s)?.[1] ?? '';
-  assert.match(hero, /<button[^>]*aria-haspopup="dialog"[^>]*>\s*<img[^>]*src="\/media\/projects\/sas-creative-avurudu-2026\.webp"/);
+  const phone = hero.match(/<button[^>]*class="featured-phone"[^>]*>.*?<\/button>/s)?.[0] ?? '';
+  assert.match(phone, /aria-haspopup="dialog" aria-label="Open featured poster, SAS Creative Avurudu 2026 Poster"/);
+  assert.match(phone, /<img[^>]*src="\/media\/projects\/sas-creative-avurudu-2026\.webp"/);
+  assert.match(phone, /<img[^>]*src="\/media\/graphic-design\/social-screen\.svg"/);
+  assert.doesNotMatch(hero, /<canvas/, 'the initial render includes a usable static phone without WebGL');
+  assert.deepEqual(await readFile('dist/client/media/projects/sas-creative-avurudu-2026.webp'),
+    await readFile('public/media/projects/sas-creative-avurudu-2026.webp'), 'the deployed poster preserves the source bytes');
   assert.equal(html.match(/<article[^>]+id="(project-\d+)"/)?.[1], 'project-28');
 });
 

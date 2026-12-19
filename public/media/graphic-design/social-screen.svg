@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1170" height="2532" viewBox="0 0 390 844" fill="none" font-family="Arial, Helvetica, sans-serif">
+  <title>SAS Creative social post interface</title>
+  <rect width="390" height="844" fill="#17191d"/>
+  <!-- Status bar and front sensor window -->
+  <g fill="#fafbff">
+    <text x="48" y="35" font-size="16" font-weight="700">9:41</text>
+    <rect x="137" y="11" width="116" height="33" rx="17" fill="#020203"/>
+    <circle cx="234" cy="27.5" r="7" fill="#0a0c12"/>
+    <circle cx="234" cy="27.5" r="4" fill="#121a32"/>
+    <circle cx="235" cy="26" r="1.6" fill="#34416a"/>
+    <path d="M274 33v-4h3.3v4zm5 0v-7h3.3v7zm5 0V23h3.3v10zm5 0V20h3.3v13z"/>
+    <path d="M297 24q9-8 18 0l-2.2 2.5q-6.8-5.8-13.6 0zm3.8 4q5.2-4.5 10.4 0l-2 2.1q-3.2-2.5-6.4 0zm3 3.3q2.2-1.9 4.4 0L306 34z"/>
+    <rect x="320" y="21.5" width="23" height="11" rx="3.5" stroke="#d0d6dd" fill="none"/>
+    <rect x="322" y="23.5" width="19" height="7" rx="1.7"/>
+    <path d="M345 25v4q3-2 0-4"/>
+  </g>
+  <!-- Feed navigation -->
+  <text x="14" y="95" font-size="38" font-weight="900" fill="#398bff" stroke="#398bff" stroke-width="1.1" letter-spacing="-2.1">facebook</text>
+  <g fill="#303338">
+    <circle cx="265" cy="82" r="18"/><circle cx="310" cy="82" r="18"/><circle cx="355" cy="82" r="18"/>
+  </g>
+  <g stroke="#f7f8fb" stroke-width="2.7" stroke-linecap="round">
+    <path d="M257 82h16m-8-8v16"/>
+    <circle cx="308" cy="80" r="7"/><path d="m313 85 6 6"/>
+  </g>
+  <path fill="#f7f8fb" d="M344 82a11 10.5 0 1 1 11 10.5q-2 0-4-.6l-4 2v-4.5q-3-3-3-7.4"/>
+  <path fill="#303338" d="m347 85 6-7 4 3 6-3-6 7-4-3z"/>
+  <path stroke="#393b40" d="M0 111.5h390"/>
+  <!-- Publisher and post caption -->
+  <circle cx="35" cy="147" r="21.5" fill="#9e0b16"/>
+  <text x="19" y="153" fill="#fff" font-weight="900" font-size="19" font-style="italic" letter-spacing="-1">sas</text>
+  <text x="67" y="144" fill="#f6f8fb" font-size="18" font-weight="700">SAS Creative</text>
+  <text x="67" y="163" fill="#b5bcc8" font-size="13">20 April 2026 ·</text>
+  <g stroke="#b5bcc8" stroke-width="1.2">
+    <circle cx="163" cy="158" r="5.5"/><ellipse cx="163" cy="158" rx="2.4" ry="5.5"/><path d="M157.5 158h11"/>
+  </g>
+  <g fill="#bbc2ca">
+    <circle cx="315" cy="142" r="2.3"/><circle cx="323" cy="142" r="2.3"/><circle cx="331" cy="142" r="2.3"/>
+    <path d="m356 135 14 14m0-14-14 14" stroke="#bbc2ca" stroke-width="2.3" stroke-linecap="round"/>
+  </g>
+  <text x="15" y="190" fill="#f4f5f8" font-size="16">Avurudu 2026</text>
+  <g transform="translate(128 184)" stroke="#ffbf3f" stroke-width="1.6" stroke-linecap="round">
+    <circle r="4" fill="#ffbf3f"/><path d="M0-7v-1M0 7v1M7 0h1M-7 0h-1M5 5l1 1M-5 5l-1 1M-5-5l-1-1M5-5l1-1"/>
+  </g>
+  <!-- The original 4:5 poster occupies y=202.5 through y=690. -->
+  <g stroke="#d4d8de" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M32 713h5v14h-5zM37 714c5-2 6-6 6-9 1-2 5-1 4 4l-1 4h6q3 0 2 4l-2 8q0 2-4 2H37"/>
+    <path d="M138 721a10 9 0 1 1 6 5l-7 2 2-6z"/>
+    <path d="M277 726q1-13 13-14v-6l11 10-11 10v-6q-8 0-13 6z"/>
+  </g>
+  <g fill="#d4d8de" font-size="15.5" font-weight="600">
+    <text x="62" y="722">Like</text><text x="166" y="722">Comment</text><text x="308" y="722">Share</text>
+  </g>
+  <path stroke="#414348" d="M0 744.5h390"/>
+  <path stroke="#4195ff" stroke-width="3" d="M7 745h63"/>
+  <path fill="#4195ff" d="m26 777 13-11 13 11v13q0 3-3 3h-7v-10h-6v10h-7q-3 0-3-3z"/>
+  <g stroke="#c8cdd5" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="104" y="769" width="27" height="19" rx="4"/><path d="M111 793h13"/>
+    <path d="M115 774v9l7-4.5z" fill="#c8cdd5" stroke-width="1"/>
+    <circle cx="191" cy="774" r="5.5"/>
+    <path d="M181 791c0-11 20-11 20 0zM201 769c8 0 8 10 0 10m3 4q7 1 7 8h-6M264 779c0-14 18-14 18 0 0 4 2 7 3 9h-24c1-2 3-5 3-9zm6 13q3 3 6 0M273 768v-2M340 771h22m-22 9h22m-22 9h22"/>
+  </g>
+  <rect x="131" y="829" width="128" height="5" rx="2.5" fill="#f3f4f7"/>
+</svg>
