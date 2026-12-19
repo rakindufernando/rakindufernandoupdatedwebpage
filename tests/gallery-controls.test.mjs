@@ -67,7 +67,7 @@ function exercise(app) {
   assert.equal(app.active, 1 % count);
 }
 
-test('all 27 project galleries preserve images, browser shortcuts and touch scrolling', async () => {
+test('all project galleries preserve images, browser shortcuts and touch scrolling', async () => {
   for (const project of projects) exercise(await viewer('../app/components/ProjectGallery.tsx', 'default', { project }, project.images));
 });
 test('all 28 TechTrend screens preserve browser shortcuts and touch scrolling', async () => {

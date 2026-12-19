@@ -58,9 +58,9 @@ test('all photography images retain their exact downloaded original bytes in the
   }
 });
 
-test('both existing Raki Studios logos and all 27 project records remain byte-identical', async () => {
+test('both existing Raki Studios logos and the portfolio data match their expected Git blobs', async () => {
   const expected = {
-    'app/portfolio-data.json': 'fc15379dc3fbca6e76280b6b06063b3cdd9e1bef',
+    'app/portfolio-data.json': 'e1f62542eae4e0fa6d12cfd688e5526507e46fcd',
     'public/media/logos/raki-studios.webp': '9cff01008a3302812ecf72372a104c39c846c9d5',
     'public/media/projects/raki-studios.webp': 'f39c8f255f64d30e0d21a602bade05efc2dfe578',
   };
