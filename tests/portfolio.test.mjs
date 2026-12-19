@@ -56,7 +56,7 @@ test('invalid categories and nonexistent pages return HTTP 404', async () => {
 });
 
 test('all projects retain unique IDs, valid categories and local images', async () => {
-  assert.equal(projects.length, 28);
+  assert.equal(projects.length, 37);
   assert.equal(new Set(projects.map((project) => project.id)).size, projects.length);
   for (const project of projects) {
     assert.ok(categories.some(([,value]) => value === project.category));

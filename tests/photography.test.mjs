@@ -60,7 +60,7 @@ test('all photography images retain their exact downloaded original bytes in the
 
 test('both existing Raki Studios logos and the portfolio data match their expected Git blobs', async () => {
   const expected = {
-    'app/portfolio-data.json': 'e1f62542eae4e0fa6d12cfd688e5526507e46fcd',
+    'app/portfolio-data.json': '95ea763ee9ce7c6c3fb94e5f90fdb69f80a7d1a6',
     'public/media/logos/raki-studios.webp': '9cff01008a3302812ecf72372a104c39c846c9d5',
     'public/media/projects/raki-studios.webp': 'f39c8f255f64d30e0d21a602bade05efc2dfe578',
   };
