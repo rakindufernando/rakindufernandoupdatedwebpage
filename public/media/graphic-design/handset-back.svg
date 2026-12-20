@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 424 878" width="848" height="1756">
+  <defs>
+    <linearGradient id="rail" x1="0" y1="0" x2=".8" y2="1">
+      <stop stop-color="#f3feff"/><stop offset=".26" stop-color="#637895"/><stop offset=".58" stop-color="#29384e"/>
+      <stop offset=".76" stop-color="#9bd9f4"/><stop offset="1" stop-color="#2b384b"/>
+    </linearGradient>
+    <radialGradient id="optics">
+      <stop stop-color="#070915"/><stop offset=".36" stop-color="#080e1d"/><stop offset=".48" stop-color="#192b52"/>
+      <stop offset=".58" stop-color="#0d152f"/><stop offset=".7" stop-color="#06080f"/><stop offset=".74" stop-color="#2c3b53"/>
+      <stop offset=".78" stop-color="#050711"/><stop offset=".96" stop-color="#0d1118"/><stop offset="1" stop-color="#4f6075"/>
+    </radialGradient>
+    <g id="camera">
+      <circle cy="5" r="53" fill="#03050a" opacity=".7"/>
+      <circle r="50" fill="url(#optics)" stroke="url(#rail)" stroke-width="6"/>
+      <circle cx="-12" cy="-12" r="6" fill="#94d6ff" opacity=".5"/>
+      <circle cx="8" cy="8" r="3" fill="#6c87cd"/>
+      <path d="M-26-29A39 39 0 0 1 21-33" fill="none" stroke="#a9dadd" stroke-opacity=".35" stroke-width="3"/>
+    </g>
+  </defs>
+  <rect x="19" y="27" width="236" height="239" rx="58" fill="#0c192a" opacity=".38"/>
+  <rect x="18" y="22" width="235" height="237" rx="58" fill="#405168" stroke="url(#rail)" stroke-width="5"/>
+  <use href="#camera" x="82" y="83"/><use href="#camera" x="82" y="195"/><use href="#camera" x="180" y="139"/>
+  <circle cx="180" cy="57" r="21" fill="#ffeccd" stroke="#1a2434" stroke-width="3"/>
+  <circle cx="180" cy="221" r="23" fill="#080e1a"/><circle cx="180" cy="221" r="11" fill="#121b2a"/>
+  <circle cx="219" cy="209" r="5" fill="#0c131d"/>
+  <path transform="translate(212 439) scale(1 -1)" fill="#101a29" d="M0 27C-27 40-43 18-37-6C-34-24-21-43-11-40C3-35 4-36 15-40C24-43 34-29 39-16C22-10 20 12 35 19C22 39 6 27 0 27M-1 31C-1 43 10 53 21 54C22 42 11 30-1 31Z"/>
+</svg>

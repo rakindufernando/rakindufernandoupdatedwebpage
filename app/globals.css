@@ -332,8 +332,8 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .category-page.editorial .category-hero { padding-block: 106px 34px; min-height: 100svh; }
 .category-page.editorial .breadcrumbs { margin-top: 4px; }
 .category-page.editorial .category-hero-top { margin-top: 12px; }
-.category-page.editorial .category-hero-bottom { padding-top: 18px; }
-.category-page.editorial .category-hero-bottom > p { max-width: 630px; }
+.category-page.editorial .category-hero-bottom { padding-top: 12px; justify-content: center; }
+.category-page.editorial .category-scroll { justify-content: center; margin: 0; }
 .featured-design { position: relative; z-index: 2; flex: 1; display: grid; grid-template-columns: 54% 46%; align-items: center; }
 .featured-design .category-title { margin: 0; }
 .featured-phone {
@@ -352,8 +352,22 @@ button, a { -webkit-tap-highlight-color: transparent; }
   border: 1px solid rgba(24,231,255,.26); border-right-color: rgba(126,122,255,.09); border-left-color: rgba(67,222,255,.54);
   box-shadow: -2px -1px 16px rgba(0,240,255,.05), inset -1px -2px 12px rgba(0,240,255,.05);
 }
-.featured-phone canvas { position: absolute; inset: 0; width: 100% !important; height: 100% !important; opacity: 0; pointer-events: none; }
-.featured-phone[data-rendered] canvas { opacity: 1; }
+.webgl-scene:not(.webgl-unavailable) ~ main .featured-phone::after { display: none; }
+@media (prefers-reduced-motion: no-preference) {
+  .category-page.editorial .webgl-unavailable ~ main::before {
+    content: ""; position: fixed; inset: -6%; pointer-events: none;
+    background: url("/media/graphic-design/constellation.svg") center / cover;
+    animation: phone-network 28s ease-in-out infinite alternate;
+  }
+  .has-feed.featured-phone::after { border-width: 3px; animation: phone-orbit 8s ease-in-out infinite alternate; }
+}
+@keyframes phone-network { to { transform: translate(2%, -2%) rotate(4deg) scale(1.06); } }
+@keyframes phone-orbit { to { transform: rotate(-9deg) scaleY(.7); } }
+.has-feed .phone-touch { position: absolute; inset: 12% 23%; z-index: 3; touch-action: pan-x pinch-zoom; }
+.phone-window { position: absolute; inset: 13.27014% 0 11.84834%; overflow: hidden; z-index: 1; }
+.phone-window span, .phone-window canvas { display: block; width: 100%; height: 100%; }
+.featured-phone > canvas { position: absolute; inset: 0; width: 100% !important; height: 100% !important; opacity: 0; pointer-events: none; }
+.featured-phone[data-rendered] > canvas { opacity: 1; }
 .featured-phone[data-rendered] .phone-still { visibility: hidden; }
 .phone-still {
   position: absolute; height: 86%; aspect-ratio: 424 / 878; left: 50%; top: 50%; transform: translate(-50%, -50%) perspective(1100px) rotateZ(6deg) rotateY(-15deg);
@@ -363,8 +377,48 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .phone-display { position: absolute; inset: 1.94% 4%; overflow: hidden; border-radius: 13.85% / 6.4%; background: #17191d; box-shadow: 0 0 0 5px #040507; }
 .phone-display img { position: absolute; inset: 0; display: block; width: 100%; }
 .phone-display img:first-child { z-index: 1; top: 23.993%; height: 57.761%; object-fit: contain; }
-.phone-display img:last-child { height: 100%; }
+.phone-display img:last-of-type { height: 100%; }
 .phone-display::after { content: ""; position: absolute; z-index: 2; inset: 0; background: linear-gradient(117deg, #ffffff24, transparent 23%, transparent 75%, #779cd210); }
+/* Keep the original screen and composite the casing in 3D without WebGL. */
+.css-phone {
+  --depth: clamp(9px, 1.23svh, 14px);
+  transform-style: preserve-3d; box-shadow: none;
+}
+.css-phone::before, .css-phone::after, .css-phone .phone-sides, .css-phone .phone-ends {
+  content: ""; position: absolute; inset: 0; border-radius: inherit; background: inherit;
+}
+.css-phone::before, .css-phone::after { backface-visibility: hidden; }
+.css-phone::before { transform: translateZ(var(--depth)); }
+.css-phone::after {
+  transform: rotateY(180deg) translateZ(var(--depth));
+  background: url("/media/graphic-design/handset-back.svg") center / 100% 100% no-repeat,
+    linear-gradient(130deg, #27303d, #636f82 calc(50% + var(--glint, 0%)), #243141);
+  box-shadow: inset 0 0 0 1px #c1e3ff, inset 0 0 0 3px #49556b;
+}
+.css-phone .phone-display { transform: translateZ(calc(var(--depth) + .2px)); backface-visibility: hidden; }
+.css-phone .phone-display::after {
+  inset: 0 -60%; transform: translateX(var(--glint, 0%));
+  background: linear-gradient(115deg, #ffffff17, transparent 35%, #ffffff0e 44%, transparent 45%, transparent 69%, #779cd226);
+}
+.css-phone .phone-sides, .css-phone .phone-ends { transform-style: preserve-3d; background: transparent; }
+.css-phone .phone-sides::before, .css-phone .phone-sides::after {
+  content: ""; position: absolute; top: 6%; height: 88%; width: calc(2 * var(--depth));
+  border-radius: 48% / 7%; transform: rotateY(90deg);
+  background: linear-gradient(90deg, #313e4e, #d6efff 12%, #7f90a2 60%, #38485b 90%, #79f2ff);
+}
+.css-phone .phone-sides::before {
+  left: calc(-1 * var(--depth));
+  background: linear-gradient(#0000 12%, #364354 12% 17%, #0000 17% 24%, #364354 24% 33%, #0000 33% 36%, #364354 36% 45%, #0000 45%),
+    linear-gradient(90deg, #84ddff, #5e6b80 16%, #8498aa 78%, #ceeeff);
+  background-size: 64% 100%, 100% 100%; background-position: center; background-repeat: no-repeat;
+}
+.css-phone .phone-sides::after { right: calc(-1 * var(--depth)); }
+.css-phone .phone-ends::before, .css-phone .phone-ends::after {
+  content: ""; position: absolute; left: 14%; width: 72%; border-radius: 10% / 44%; height: calc(2 * var(--depth));
+  transform: rotateX(90deg); background: linear-gradient(#adcfe6, #44576b, #8497ae);
+}
+.css-phone .phone-ends::before { top: calc(-1 * var(--depth)); }
+.css-phone .phone-ends::after { bottom: calc(-1 * var(--depth)); }
 .category-page.cinematic .category-hero-image { transform: none; width: 66%; right: 0; height: 400px; border-right: 0; }
 .category-page.photographic .category-hero-image { transform: none; width: 54%; top: 220px; height: 490px; }
 .category-projects { padding-top: 100px; padding-bottom: 0; }
@@ -463,8 +517,9 @@ dialog.project-modal::backdrop { background: rgba(2,4,7,.84); backdrop-filter: b
   .category-page.technical .category-title { font-size: clamp(2.45rem,10.8vw,4.7rem); }
   .category-hero-image, .category-page.photographic .category-hero-image, .category-page.cinematic .category-hero-image { width: 78%; height: 285px; right: 22px; top: 295px; transform: none; opacity: .52; }
   .category-page.editorial .category-hero { padding-top: 94px; }
-  .featured-design { grid-template-columns: 1fr; gap: 6px; padding-top: 20px; }
-  .featured-phone { width: min(100%, 84vw, 355px); }
+  .featured-design { grid-template-columns: 1fr; gap: 14px; padding-top: 20px; }
+  .featured-phone { width: min(100%, 84vw, 38svh, 355px); min-width: min(260px, 100%); }
+  .css-phone { --depth: min(2.3vw, 10px); }
   .featured-phone::after { inset: 23% -15%; }
   .category-page.technical .category-hero-image { padding: 12px; top: 240px; }
   .category-hero-image > div { background: linear-gradient(90deg, rgba(5,7,11,.6), rgba(5,7,11,.1)),linear-gradient(0deg,rgba(5,7,11,.6),transparent); }

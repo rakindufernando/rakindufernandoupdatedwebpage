@@ -41,7 +41,7 @@ export default function CategoryExperience({ category, projects, cover, nextCate
   );
 
   return (
-    <PortfolioShell key={category.slug} categoryPage personality={category.personality} background={featured ? "custom" : "portfolio"}>
+    <PortfolioShell key={category.slug} categoryPage personality={category.personality}>
       <section id="category-top" className="category-hero section-pad" aria-labelledby="category-title">
         <Link href="/#work" className="back-to-work hero-reveal"><span aria-hidden="true">↖</span> Back to Work</Link>
         <nav className="breadcrumbs" aria-label="Breadcrumb"><Link href="/">Home</Link><span aria-hidden="true">/</span><span aria-current="page">{category.name}</span></nav>
@@ -49,7 +49,7 @@ export default function CategoryExperience({ category, projects, cover, nextCate
         {featured ? (
           <div className="featured-design">
             {heading}
-            <FeaturedPhone project={featured} onOpen={() => openProject(featured)} />
+            <FeaturedPhone project={featured} projects={projects} onOpen={openProject} />
           </div>
         ) : (
           <>
@@ -57,7 +57,10 @@ export default function CategoryExperience({ category, projects, cover, nextCate
             {heading}
           </>
         )}
-        <div className="category-hero-bottom"><p className="hero-reveal">{category.introduction}</p><a className="category-scroll hero-reveal" href="#category-projects"><span className="scroll-cue"><i aria-hidden="true" /> Scroll to explore</span><span aria-hidden="true">↓</span></a></div>
+        <div className="category-hero-bottom">
+          {category.slug !== "graphic-design" && <p className="hero-reveal">{category.introduction}</p>}
+          <a className="category-scroll hero-reveal" href="#category-projects"><span className="scroll-cue"><i aria-hidden="true" /> Scroll to explore</span><span aria-hidden="true">↓</span></a>
+        </div>
         <span className="category-hero-number" aria-hidden="true">{category.number}</span>
       </section>
 

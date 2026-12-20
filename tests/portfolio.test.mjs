@@ -55,6 +55,9 @@ test('Graphic Design features the Avurudu poster above the collection and lists 
   const html = decode(await (await render('/work/graphic-design')).text());
   const hero = html.match(/<section id="category-top"[^>]*>(.*?)<\/section>/s)?.[1] ?? '';
   const phone = hero.match(/<button[^>]*class="featured-phone"[^>]*>.*?<\/button>/s)?.[0] ?? '';
+  assert.doesNotMatch(hero, /<p |I design posters|For an Avurudu invitation/);
+  assert.match(html, /class="webgl-scene"/, 'the portfolio background is present');
+  assert.match(phone, /aria-keyshortcuts="ArrowUp ArrowDown"/);
   assert.match(phone, /aria-haspopup="dialog" aria-label="Open featured poster, SAS Creative Avurudu 2026 Poster"/);
   assert.match(phone, /<img[^>]*src="\/media\/projects\/sas-creative-avurudu-2026\.webp"/);
   assert.match(phone, /<img[^>]*src="\/media\/graphic-design\/social-screen\.svg"/);

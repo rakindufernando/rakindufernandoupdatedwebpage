@@ -1,3 +1,4 @@
+import type { Feed } from "./phoneFeed";
 import {
   CanvasTexture, EquirectangularReflectionMapping, ShaderMaterial, SRGBColorSpace, Texture,
 } from "three";
@@ -44,20 +45,20 @@ function imageMap(element: HTMLImageElement | HTMLCanvasElement) {
   return texture;
 }
 
-// Sample the source image at its native resolution. Only the glass highlight
-// moves. Neither the UI nor the artwork needs rasterising on each frame.
-export function displayMaterial(artwork: HTMLImageElement, controls: HTMLImageElement) {
-  const poster = imageMap(artwork);
-  // WebGL uploads inline SVGs at their CSS size in some browsers. Give the
-  // vector interface its own fixed-resolution surface, independent of layout.
-  const interfaceLayer = document.createElement("canvas");
-  interfaceLayer.width = controls.naturalWidth;
-  interfaceLayer.height = controls.naturalHeight;
-  interfaceLayer.getContext("2d")!.drawImage(controls, 0, 0, interfaceLayer.width, interfaceLayer.height);
-  const ui = imageMap(interfaceLayer);
+// Preserve the navigation bars while the two visible posts slide underneath.
+export function displayMaterial(feed: Feed) {
+  const ui = imageMap(feed.ui);
+  const textures = new Map<HTMLCanvasElement, Texture>();
+  const texture = (panel: HTMLCanvasElement) => {
+    if (!textures.has(panel)) textures.set(panel, imageMap(panel));
+    return textures.get(panel)!;
+  };
+  const first = { value: texture(feed.frame.first) };
+  const second = { value: first.value };
+  const offset = { value: 0 };
   const light = { value: 0 };
   const material = new ShaderMaterial({
-    uniforms: { ui: { value: ui }, poster: { value: poster }, light },
+    uniforms: { ui: { value: ui }, first, second, offset, light },
     toneMapped: false,
     vertexShader: `
       varying vec2 screenUV;
@@ -76,13 +77,16 @@ export function displayMaterial(artwork: HTMLImageElement, controls: HTMLImageEl
       varying vec3 eye;
       varying vec3 surface;
       uniform sampler2D ui;
-      uniform sampler2D poster;
+      uniform sampler2D first;
+      uniform sampler2D second;
+      uniform float offset;
       uniform float light;
       void main() {
-        float y = (844.0 * screenUV.y - 154.0) / 487.5;
-        gl_FragColor = y > 0.0 && y < 1.0
-          ? texture2D(poster, vec2(screenUV.x, y), -0.35)
-          : texture2D(ui, screenUV, -0.35);
+        float y = (844.0 * (1.0 - screenUV.y) - 112.0) / 632.0;
+        float row = y + offset;
+        if (y < 0.0 || y >= 1.0) gl_FragColor = texture2D(ui, screenUV, -0.35);
+        else if (row < 1.0) gl_FragColor = texture2D(first, vec2(screenUV.x, 1.0-row), -0.35);
+        else gl_FragColor = texture2D(second, vec2(screenUV.x, 2.0-row), -0.35);
 
         vec3 V = normalize(eye);
         vec3 N = normalize(surface);
@@ -96,7 +100,18 @@ export function displayMaterial(artwork: HTMLImageElement, controls: HTMLImageEl
       }
     `,
   });
-  return { material, light, poster, ui };
+  return {
+    material, light,
+    update() {
+      first.value = texture(feed.frame.first);
+      second.value = texture(feed.frame.second);
+      offset.value = feed.frame.offset;
+    },
+    dispose() {
+      textures.forEach(map => map.dispose());
+      ui.dispose();
+    },
+  };
 }
 
 // The large rear panel is satin glass. Its broad studio reflections only

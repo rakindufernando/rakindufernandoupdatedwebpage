@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900">
+  <defs>
+    <marker id="star" markerWidth="5" markerHeight="5" refX="2.5" refY="2.5">
+      <circle cx="2.5" cy="2.5" r="1.5" fill="#00f0ff" opacity=".28"/>
+    </marker>
+    <pattern id="field" width="276" height="215" patternUnits="userSpaceOnUse">
+      <path d="M52 110h2m121-65h2m36 138h1m-99-55h1m119-21h2M21 26h1" stroke="#65dbff" stroke-opacity=".22" stroke-width="1.5"/>
+    </pattern>
+  </defs>
+  <rect width="1440" height="900" fill="url(#field)"/>
+  <g stroke="#00eaff" stroke-opacity=".085" stroke-width="1" fill="none" marker-mid="url(#star)">
+    <path d="M145 0 258 115 436 84 563 216 705 205 617 362 810 300 705 205 893 70 1059 194 1150 356 1264 328 1422 466 1185 547 1264 328 1398 144 1059 194 810 300 905 492 1150 356 810 300 931 342 1185 547 1242 722 1422 466"/>
+    <path d="M0 553 124 448 279 536 360 411 489 472 617 362 563 216 360 411 258 115 124 448 0 251M276 900 325 712 279 536 489 472 563 692 713 648 754 521 617 362 713 648 889 777 930 602 754 521 905 492 930 602 1185 547 1093 762 930 602 1242 722 1093 762 1227 900"/>
+  </g>
+</svg>

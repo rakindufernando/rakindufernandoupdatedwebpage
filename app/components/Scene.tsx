@@ -2,7 +2,7 @@
 
 import { useEffect, useRef } from "react";
 
-export default function Scene({ paused = false }: { paused?: boolean } = {}) {
+export default function Scene({ paused = false, behindPhone = false }: { paused?: boolean; behindPhone?: boolean } = {}) {
   const canvasRef = useRef<HTMLCanvasElement>(null);
 
   useEffect(() => {
@@ -19,9 +19,12 @@ export default function Scene({ paused = false }: { paused?: boolean } = {}) {
       disposeScene();
       if (motionQuery.matches || paused) { canvas.classList.add("webgl-unavailable"); return; }
       const mobile = compactQuery.matches;
+      // Leave more of the frame budget for the foreground phone on this page.
+      const antialias = !mobile && !behindPhone;
+      const pixelRatio = () => Math.min(window.devicePixelRatio || 1, mobile || behindPhone ? 1 : 1.5);
       let context: WebGL2RenderingContext | null;
       try {
-        context = canvas.getContext("webgl2", { alpha: true, antialias: !mobile, powerPreference: "low-power" });
+        context = canvas.getContext("webgl2", { alpha: true, antialias, powerPreference: "low-power" });
       } catch {
         canvas.classList.add("webgl-unavailable");
         return;
@@ -34,7 +37,7 @@ export default function Scene({ paused = false }: { paused?: boolean } = {}) {
 
       let renderer: import("three").WebGLRenderer;
       try {
-        renderer = new THREE.WebGLRenderer({ canvas, context, alpha: true, antialias: !mobile, powerPreference: "low-power" });
+        renderer = new THREE.WebGLRenderer({ canvas, context, alpha: true, antialias, powerPreference: "low-power" });
       } catch {
         canvas.classList.add("webgl-unavailable");
         return;
@@ -53,7 +56,7 @@ export default function Scene({ paused = false }: { paused?: boolean } = {}) {
         renderer.dispose();
       };
       try {
-        renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, mobile ? 1 : 1.5));
+        renderer.setPixelRatio(pixelRatio());
         renderer.setSize(window.innerWidth, window.innerHeight);
         renderer.outputColorSpace = THREE.SRGBColorSpace;
 
@@ -144,7 +147,7 @@ export default function Scene({ paused = false }: { paused?: boolean } = {}) {
           camera.aspect = window.innerWidth / window.innerHeight;
           camera.updateProjectionMatrix();
           renderer.setSize(window.innerWidth, window.innerHeight);
-          renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, mobile ? 1 : 1.5));
+          renderer.setPixelRatio(pixelRatio());
         };
 
         window.addEventListener("pointermove", pointer, { passive: true });
@@ -160,7 +163,7 @@ export default function Scene({ paused = false }: { paused?: boolean } = {}) {
         const animate = (now = 0) => {
           if (blocked() || cancelled || contextLost || disposed) return;
           frame = requestAnimationFrame(animate);
-          if (now - lastFrame < (mobile ? 1000 / 30 : 1000 / 60 - 0.8)) return;
+          if (now - lastFrame < (behindPhone ? 1000 / 24 : mobile ? 1000 / 30 : 1000 / 60 - 0.8)) return;
           elapsed += Math.min((now - lastFrame) / 1000, .05);
           lastFrame = now;
           const time = elapsed;
@@ -198,7 +201,7 @@ export default function Scene({ paused = false }: { paused?: boolean } = {}) {
     const timer = !motionQuery.matches && !paused && idle === null ? window.setTimeout(start, 350) : null;
     if (motionQuery.matches || paused) canvas.classList.add("webgl-unavailable");
     return () => { if (idle !== null) window.cancelIdleCallback(idle); if (timer !== null) window.clearTimeout(timer); cancelled = true; generation++; motionQuery.removeEventListener("change", start); compactQuery.removeEventListener("change", start); canvas.removeEventListener("webglcontextrestored", start); disposeScene(); };
-  }, [paused]);
+  }, [paused, behindPhone]);
 
   return <canvas ref={canvasRef} className="webgl-scene" aria-hidden="true" />;
 }

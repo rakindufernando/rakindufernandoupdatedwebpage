@@ -3,6 +3,7 @@ import {
   MeshStandardMaterial, Shape, ShapeGeometry, TorusGeometry,
 } from "three";
 import { mergeGeometries } from "three/examples/jsm/utils/BufferGeometryUtils.js";
+import type { Feed } from "./phoneFeed";
 import { displayMaterial, lensMaterial, satinMaterial, studioMap } from "./phoneMaterials";
 
 function rounded(width: number, height: number, radius: number) {
@@ -71,10 +72,10 @@ function rearInlay() {
 }
 
 // Model units match the screen artwork's viewBox. Positive Z faces the viewer.
-export function buildHandset(artwork: HTMLImageElement, controls: HTMLImageElement) {
+export function buildHandset(feed: Feed) {
   const group = new Group();
   const environment = studioMap();
-  const screen = displayMaterial(artwork, controls);
+  const screen = displayMaterial(feed);
   const finish = (color: number, metalness: number, roughness: number) =>
     new MeshStandardMaterial({ color, metalness, roughness, envMap: environment, envMapIntensity: 1.45 });
   const titanium = finish(0xb0b8c3, .94, .24);
@@ -145,14 +146,14 @@ export function buildHandset(artwork: HTMLImageElement, controls: HTMLImageEleme
   batches.clear();
   return {
     group,
+    updateDisplay: screen.update,
     setHighlight(value: number) { screen.light.value = value; },
     dispose() {
       group.children.forEach(child => {
         if (child instanceof Mesh) { child.geometry.dispose(); child.material.dispose(); }
       });
       environment.dispose();
-      screen.poster.dispose();
-      screen.ui.dispose();
+      screen.dispose();
     },
   };
 }
